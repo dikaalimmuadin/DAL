@@ -1,0 +1,201 @@
+solver,instance,k,ukuran_sol_byte,status,keterangan
+goat,exact001.gr,3,14,VALID,
+goat,exact003.gr,42,210,VALID,
+goat,exact005.gr,46,228,VALID,
+goat,exact007.gr,86,453,VALID,
+goat,exact009.gr,90,492,VALID,
+goat,exact011.gr,81,419,VALID,
+goat,exact013.gr,,0,INVALID,"hasil bukan cluster graph (komponen 40 simpul punya 297 edge, seharusnya 780)"
+goat,exact015.gr,164,886,VALID,
+goat,exact017.gr,,0,INVALID,"hasil bukan cluster graph (komponen 50 simpul punya 385 edge, seharusnya 1225)"
+goat,exact019.gr,,0,INVALID,"hasil bukan cluster graph (komponen 50 simpul punya 489 edge, seharusnya 1225)"
+goat,exact021.gr,322,1826,VALID,
+goat,exact023.gr,281,1643,VALID,
+goat,exact025.gr,439,2444,VALID,
+goat,exact027.gr,,0,INVALID,"hasil bukan cluster graph (komponen 70 simpul punya 795 edge, seharusnya 2415)"
+goat,exact029.gr,509,2964,VALID,
+goat,exact031.gr,285,1600,VALID,
+goat,exact033.gr,,0,INVALID,"hasil bukan cluster graph (komponen 80 simpul punya 1348 edge, seharusnya 3160)"
+goat,exact035.gr,385,2195,VALID,
+goat,exact037.gr,,0,INVALID,"hasil bukan cluster graph (komponen 90 simpul punya 1330 edge, seharusnya 4005)"
+goat,exact039.gr,665,3851,VALID,
+goat,exact041.gr,184,1063,VALID,
+goat,exact043.gr,,0,INVALID,"hasil bukan cluster graph (komponen 100 simpul punya 1624 edge, seharusnya 4950)"
+goat,exact045.gr,,0,INVALID,"hasil bukan cluster graph (komponen 100 simpul punya 1981 edge, seharusnya 4950)"
+goat,exact047.gr,749,4296,VALID,
+goat,exact049.gr,,0,INVALID,"hasil bukan cluster graph (komponen 113 simpul punya 1896 edge, seharusnya 6328)"
+goat,exact051.gr,,0,INVALID,"hasil bukan cluster graph (komponen 120 simpul punya 2251 edge, seharusnya 7140)"
+goat,exact053.gr,,0,INVALID,"hasil bukan cluster graph (komponen 120 simpul punya 2588 edge, seharusnya 7140)"
+goat,exact055.gr,,0,INVALID,"hasil bukan cluster graph (komponen 120 simpul punya 3723 edge, seharusnya 7140)"
+goat,exact057.gr,122,787,VALID,
+goat,exact059.gr,,0,INVALID,"hasil bukan cluster graph (komponen 121 simpul punya 2174 edge, seharusnya 7260)"
+goat,exact061.gr,116,716,VALID,
+goat,exact063.gr,,0,INVALID,"hasil bukan cluster graph (komponen 97 simpul punya 2374 edge, seharusnya 4656)"
+goat,exact065.gr,128,781,VALID,
+goat,exact067.gr,792,5118,VALID,
+goat,exact069.gr,,0,INVALID,"hasil bukan cluster graph (komponen 140 simpul punya 2915 edge, seharusnya 9730)"
+goat,exact071.gr,,0,INVALID,"hasil bukan cluster graph (komponen 140 simpul punya 4298 edge, seharusnya 9730)"
+goat,exact073.gr,1612,10113,VALID,
+goat,exact075.gr,132,866,VALID,
+goat,exact077.gr,78,490,VALID,
+goat,exact079.gr,48,319,VALID,
+goat,exact081.gr,,0,INVALID,"hasil bukan cluster graph (komponen 159 simpul punya 3752 edge, seharusnya 12561)"
+goat,exact083.gr,,0,INVALID,"hasil bukan cluster graph (komponen 160 simpul punya 4259 edge, seharusnya 12720)"
+goat,exact085.gr,1047,6722,VALID,
+goat,exact087.gr,,0,INVALID,"hasil bukan cluster graph (komponen 160 simpul punya 9200 edge, seharusnya 12720)"
+goat,exact089.gr,,0,INVALID,"hasil bukan cluster graph (komponen 171 simpul punya 1623 edge, seharusnya 14535)"
+goat,exact091.gr,,0,INVALID,"hasil bukan cluster graph (komponen 180 simpul punya 4602 edge, seharusnya 16110)"
+goat,exact093.gr,,0,INVALID,"hasil bukan cluster graph (komponen 180 simpul punya 6502 edge, seharusnya 16110)"
+goat,exact095.gr,358,2388,VALID,
+goat,exact097.gr,95,670,VALID,
+goat,exact099.gr,,0,INVALID,"hasil bukan cluster graph (komponen 184 simpul punya 1367 edge, seharusnya 16836)"
+goat,exact101.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 6731 edge, seharusnya 19900)"
+goat,exact103.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 7081 edge, seharusnya 19900)"
+goat,exact105.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 12309 edge, seharusnya 19900)"
+goat,exact107.gr,,0,INVALID,"hasil bukan cluster graph (komponen 12 simpul punya 59 edge, seharusnya 66)"
+goat,exact109.gr,,0,INVALID,"hasil bukan cluster graph (komponen 177 simpul punya 6135 edge, seharusnya 15576)"
+goat,exact111.gr,2412,16789,VALID,
+goat,exact113.gr,999,6819,VALID,
+goat,exact115.gr,306,2166,VALID,
+goat,exact117.gr,,0,INVALID,"hasil bukan cluster graph (komponen 206 simpul punya 6631 edge, seharusnya 21115)"
+goat,exact119.gr,184,1303,VALID,
+goat,exact121.gr,742,5185,VALID,
+goat,exact123.gr,416,2853,VALID,
+goat,exact125.gr,1413,9861,VALID,
+goat,exact127.gr,130,932,VALID,
+goat,exact129.gr,,0,INVALID,"hasil bukan cluster graph (komponen 216 simpul punya 6964 edge, seharusnya 23220)"
+goat,exact131.gr,,0,INVALID,"hasil bukan cluster graph (komponen 3 simpul punya 2 edge, seharusnya 3)"
+goat,exact133.gr,,0,INVALID,"hasil bukan cluster graph (komponen 221 simpul punya 18291 edge, seharusnya 24310)"
+goat,exact135.gr,772,5406,VALID,
+goat,exact137.gr,16,116,VALID,
+goat,exact139.gr,,0,INVALID,"hasil bukan cluster graph (komponen 232 simpul punya 17300 edge, seharusnya 26796)"
+goat,exact141.gr,,0,INVALID,"hasil bukan cluster graph (komponen 23 simpul punya 85 edge, seharusnya 253)"
+goat,exact143.gr,,0,INVALID,"hasil bukan cluster graph (komponen 247 simpul punya 3813 edge, seharusnya 30381)"
+goat,exact145.gr,,0,INVALID,"hasil bukan cluster graph (komponen 250 simpul punya 6574 edge, seharusnya 31125)"
+goat,exact147.gr,,0,INVALID,"hasil bukan cluster graph (komponen 250 simpul punya 11421 edge, seharusnya 31125)"
+goat,exact149.gr,,0,INVALID,"hasil bukan cluster graph (komponen 250 simpul punya 22395 edge, seharusnya 31125)"
+goat,exact151.gr,1258,8491,VALID,
+goat,exact153.gr,6,43,VALID,
+goat,exact155.gr,63,433,VALID,
+goat,exact157.gr,,0,INVALID,"hasil bukan cluster graph (komponen 157 simpul punya 2562 edge, seharusnya 12246)"
+goat,exact159.gr,1483,10543,VALID,
+goat,exact161.gr,333,2315,VALID,
+goat,exact163.gr,,0,INVALID,"hasil bukan cluster graph (komponen 50 simpul punya 1109 edge, seharusnya 1225)"
+goat,exact165.gr,,0,INVALID,"hasil bukan cluster graph (komponen 279 simpul punya 24777 edge, seharusnya 38781)"
+goat,exact167.gr,,0,INVALID,"hasil bukan cluster graph (komponen 300 simpul punya 14191 edge, seharusnya 44850)"
+goat,exact169.gr,,0,INVALID,"hasil bukan cluster graph (komponen 300 simpul punya 15456 edge, seharusnya 44850)"
+goat,exact171.gr,2901,20394,VALID,
+goat,exact173.gr,100,734,VALID,
+goat,exact175.gr,557,4070,VALID,
+goat,exact177.gr,,0,INVALID,"hasil bukan cluster graph (komponen 313 simpul punya 14634 edge, seharusnya 48828)"
+goat,exact179.gr,,0,INVALID,"hasil bukan cluster graph (komponen 36 simpul punya 53 edge, seharusnya 630)"
+goat,exact181.gr,,0,INVALID,"hasil bukan cluster graph (komponen 330 simpul punya 3253 edge, seharusnya 54285)"
+goat,exact183.gr,,0,INVALID,"hasil bukan cluster graph (komponen 330 simpul punya 5613 edge, seharusnya 54285)"
+goat,exact185.gr,203,1510,VALID,
+goat,exact187.gr,,0,INVALID,"hasil bukan cluster graph (komponen 285 simpul punya 7137 edge, seharusnya 40470)"
+goat,exact189.gr,,0,INVALID,"hasil bukan cluster graph (komponen 347 simpul punya 31752 edge, seharusnya 60031)"
+goat,exact191.gr,,0,INVALID,"hasil bukan cluster graph (komponen 400 simpul punya 31201 edge, seharusnya 79800)"
+goat,exact193.gr,,0,INVALID,"hasil bukan cluster graph (komponen 400 simpul punya 42153 edge, seharusnya 79800)"
+goat,exact195.gr,,0,INVALID,"hasil bukan cluster graph (komponen 64 simpul punya 399 edge, seharusnya 2016)"
+goat,exact197.gr,,0,INVALID,"hasil bukan cluster graph (komponen 620 simpul punya 35188 edge, seharusnya 191890)"
+goat,exact199.gr,,0,INVALID,"hasil bukan cluster graph (komponen 620 simpul punya 163863 edge, seharusnya 191890)"
+kapoce,exact001.gr,3,14,VALID,
+kapoce,exact003.gr,42,210,VALID,
+kapoce,exact005.gr,46,231,VALID,
+kapoce,exact007.gr,86,451,VALID,
+kapoce,exact009.gr,90,492,VALID,
+kapoce,exact011.gr,81,419,VALID,
+kapoce,exact013.gr,181,1003,VALID,
+kapoce,exact015.gr,164,884,VALID,
+kapoce,exact017.gr,236,1309,VALID,
+kapoce,exact019.gr,,0,INVALID,"hasil bukan cluster graph (komponen 50 simpul punya 489 edge, seharusnya 1225)"
+kapoce,exact021.gr,322,1826,VALID,
+kapoce,exact023.gr,281,1643,VALID,
+kapoce,exact025.gr,439,2444,VALID,
+kapoce,exact027.gr,432,2453,VALID,
+kapoce,exact029.gr,509,2964,VALID,
+kapoce,exact031.gr,285,1600,VALID,
+kapoce,exact033.gr,672,3827,VALID,
+kapoce,exact035.gr,385,2195,VALID,
+kapoce,exact037.gr,703,4119,VALID,
+kapoce,exact039.gr,665,3851,VALID,
+kapoce,exact041.gr,184,1063,VALID,
+kapoce,exact043.gr,,0,INVALID,"hasil bukan cluster graph (komponen 100 simpul punya 1624 edge, seharusnya 4950)"
+kapoce,exact045.gr,1085,6388,VALID,
+kapoce,exact047.gr,749,4296,VALID,
+kapoce,exact049.gr,854,5197,VALID,
+kapoce,exact051.gr,,0,INVALID,"hasil bukan cluster graph (komponen 120 simpul punya 2251 edge, seharusnya 7140)"
+kapoce,exact053.gr,,0,INVALID,"hasil bukan cluster graph (komponen 120 simpul punya 2588 edge, seharusnya 7140)"
+kapoce,exact055.gr,1410,8550,VALID,
+kapoce,exact057.gr,122,787,VALID,
+kapoce,exact059.gr,976,6075,VALID,
+kapoce,exact061.gr,116,716,VALID,
+kapoce,exact063.gr,665,4220,VALID,
+kapoce,exact065.gr,128,781,VALID,
+kapoce,exact067.gr,792,5117,VALID,
+kapoce,exact069.gr,,0,INVALID,"hasil bukan cluster graph (komponen 140 simpul punya 2915 edge, seharusnya 9730)"
+kapoce,exact071.gr,2131,13666,VALID,
+kapoce,exact073.gr,1612,10113,VALID,
+kapoce,exact075.gr,132,866,VALID,
+kapoce,exact077.gr,78,490,VALID,
+kapoce,exact079.gr,48,319,VALID,
+kapoce,exact081.gr,2042,13530,VALID,
+kapoce,exact083.gr,,0,INVALID,"hasil bukan cluster graph (komponen 160 simpul punya 4259 edge, seharusnya 12720)"
+kapoce,exact085.gr,1047,6772,VALID,
+kapoce,exact087.gr,3243,22722,VALID,
+kapoce,exact089.gr,534,3560,VALID,
+kapoce,exact091.gr,,0,INVALID,"hasil bukan cluster graph (komponen 180 simpul punya 4602 edge, seharusnya 16110)"
+kapoce,exact093.gr,,0,INVALID,"hasil bukan cluster graph (komponen 180 simpul punya 6502 edge, seharusnya 16110)"
+kapoce,exact095.gr,358,2388,VALID,
+kapoce,exact097.gr,95,669,VALID,
+kapoce,exact099.gr,650,4446,VALID,
+kapoce,exact101.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 6731 edge, seharusnya 19900)"
+kapoce,exact103.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 7081 edge, seharusnya 19900)"
+kapoce,exact105.gr,,0,INVALID,"hasil bukan cluster graph (komponen 200 simpul punya 12309 edge, seharusnya 19900)"
+kapoce,exact107.gr,274,1949,VALID,
+kapoce,exact109.gr,2436,17013,VALID,
+kapoce,exact111.gr,2412,16789,VALID,
+kapoce,exact113.gr,999,6819,VALID,
+kapoce,exact115.gr,306,2166,VALID,
+kapoce,exact117.gr,2777,19054,VALID,
+kapoce,exact119.gr,184,1302,VALID,
+kapoce,exact121.gr,742,5185,VALID,
+kapoce,exact123.gr,416,2853,VALID,
+kapoce,exact125.gr,1413,9861,VALID,
+kapoce,exact127.gr,130,932,VALID,
+kapoce,exact129.gr,2211,15368,VALID,
+kapoce,exact131.gr,386,2750,VALID,
+kapoce,exact133.gr,4836,33814,VALID,
+kapoce,exact135.gr,772,5406,VALID,
+kapoce,exact137.gr,16,116,VALID,
+kapoce,exact139.gr,5514,39779,VALID,
+kapoce,exact141.gr,697,5043,VALID,
+kapoce,exact143.gr,1475,10560,VALID,
+kapoce,exact145.gr,1761,12884,VALID,
+kapoce,exact147.gr,3975,28204,VALID,
+kapoce,exact149.gr,5807,41030,VALID,
+kapoce,exact151.gr,1258,8491,VALID,
+kapoce,exact153.gr,6,43,VALID,
+kapoce,exact155.gr,63,432,VALID,
+kapoce,exact157.gr,1117,8003,VALID,
+kapoce,exact159.gr,1483,10543,VALID,
+kapoce,exact161.gr,333,2311,VALID,
+kapoce,exact163.gr,1538,10983,VALID,
+kapoce,exact165.gr,6094,44186,VALID,
+kapoce,exact167.gr,,0,INVALID,"hasil bukan cluster graph (komponen 300 simpul punya 14191 edge, seharusnya 44850)"
+kapoce,exact169.gr,,0,INVALID,"hasil bukan cluster graph (komponen 300 simpul punya 15456 edge, seharusnya 44850)"
+kapoce,exact171.gr,2901,20394,VALID,
+kapoce,exact173.gr,100,734,VALID,
+kapoce,exact175.gr,557,4066,VALID,
+kapoce,exact177.gr,4089,30087,VALID,
+kapoce,exact179.gr,,0,INVALID,"hasil bukan cluster graph (komponen 36 simpul punya 53 edge, seharusnya 630)"
+kapoce,exact181.gr,,0,INVALID,"hasil bukan cluster graph (komponen 330 simpul punya 3253 edge, seharusnya 54285)"
+kapoce,exact183.gr,,0,INVALID,"hasil bukan cluster graph (komponen 330 simpul punya 5613 edge, seharusnya 54285)"
+kapoce,exact185.gr,203,1509,VALID,
+kapoce,exact187.gr,3814,27986,VALID,
+kapoce,exact189.gr,8563,62862,VALID,
+kapoce,exact191.gr,,0,INVALID,"hasil bukan cluster graph (komponen 400 simpul punya 31201 edge, seharusnya 79800)"
+kapoce,exact193.gr,,0,INVALID,"hasil bukan cluster graph (komponen 400 simpul punya 42153 edge, seharusnya 79800)"
+kapoce,exact195.gr,,0,INVALID,"hasil bukan cluster graph (komponen 64 simpul punya 399 edge, seharusnya 2016)"
+kapoce,exact197.gr,,0,INVALID,"hasil bukan cluster graph (komponen 620 simpul punya 35188 edge, seharusnya 191890)"
+kapoce,exact199.gr,27073,202931,VALID,

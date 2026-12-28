@@ -1,0 +1,12 @@
+# repo lain yang punya git sendiri, cukup disebut di README
+kapoce/
+goat/
+benchmark-pace-2021/
+
+# data besar dan sementara
+instances/
+hasil-arsip-*/
+hasil/*/solutions/
+__pycache__/
+*.err
+*.out

@@ -1,0 +1,428 @@
+Track     : heuristic
+Timeout   : 30 s per instance (grace 5 s)
+Instance  : 100 file (sumber: kapoce)
+kapoce    : /home/dika/Tugas/DAL/kapoce/build/heuristic --time-limit=30   [membatasi waktu sendiri]   (cwd: /home/dika/Tugas/DAL/kapoce/config)
+goat      : /home/dika/Tugas/DAL/goat/heuristic/exe_heuristic/main_heuristic   (cwd: /home/dika/Tugas/DAL/goat/heuristic)
+CSV       : /home/dika/Tugas/DAL/hasil/heuristic/results_heuristic_20261228_063910.csv
+
+[  1/100] heur001.gr  (n=10, m=31)
+      kapoce  OK        k=10        wall=    0.72s  cpu=    0.71s  mem=   21.1MB
+      goat    OK        k=10        wall=    0.01s  cpu=    0.00s  mem=   21.1MB
+[  2/100] heur009.gr  (n=250, m=1450)
+      kapoce  OK        k=697       wall=   24.53s  cpu=   24.52s  mem=   21.1MB
+      goat    OK        k=702       wall=    0.52s  cpu=    0.52s  mem=   21.6MB
+[  3/100] heur027.gr  (n=330, m=2256)
+      kapoce  OK        k=1081      wall=   30.01s  cpu=   30.01s  mem=   21.6MB
+      goat    OK        k=1119      wall=    1.24s  cpu=    1.24s  mem=   21.6MB
+[  4/100] heur003.gr  (n=120, m=2588)
+      kapoce  OK        k=1481      wall=   26.89s  cpu=   26.89s  mem=   21.6MB
+      goat    OK        k=1485      wall=    0.09s  cpu=    0.09s  mem=   22.1MB
+[  5/100] heur005.gr  (n=160, m=4015)
+      kapoce  OK        k=2434      wall=   30.01s  cpu=   30.01s  mem=   22.1MB
+      goat    OK        k=2434      wall=    0.20s  cpu=    0.20s  mem=   22.1MB
+[  6/100] heur029.gr  (n=330, m=4329)
+      kapoce  OK        k=2159      wall=   30.01s  cpu=   30.01s  mem=   22.1MB
+      goat    OK        k=2226      wall=    1.20s  cpu=    1.20s  mem=   22.1MB
+[  7/100] heur075.gr  (n=620, m=3992)
+      kapoce  OK        k=2529      wall=   30.01s  cpu=   30.01s  mem=   22.1MB
+      goat    OK        k=2556      wall=    7.59s  cpu=    7.58s  mem=   24.7MB
+[  8/100] heur007.gr  (n=200, m=6731)
+      kapoce  OK        k=4198      wall=   30.01s  cpu=   30.01s  mem=   22.1MB
+      goat    OK        k=4207      wall=    0.42s  cpu=    0.41s  mem=   22.7MB
+[  9/100] heur057.gr  (n=491, m=5958)
+      kapoce  OK        k=2820      wall=   30.01s  cpu=   30.01s  mem=   22.9MB
+      goat    OK        k=2831      wall=    4.31s  cpu=    4.31s  mem=   22.9MB
+[ 10/100] heur011.gr  (n=250, m=6574)
+      kapoce  OK        k=1761      wall=   30.01s  cpu=   30.01s  mem=   22.9MB
+      goat    OK        k=1761      wall=    0.57s  cpu=    0.57s  mem=   22.9MB
+[ 11/100] heur031.gr  (n=330, m=7270)
+      kapoce  OK        k=3684      wall=   30.01s  cpu=   30.01s  mem=   22.9MB
+      goat    OK        k=3716      wall=    1.26s  cpu=    1.25s  mem=   22.9MB
+[ 12/100] heur069.gr  (n=551, m=7608)
+      kapoce  OK        k=2387      wall=   30.01s  cpu=   30.01s  mem=   22.9MB
+      goat    OK        k=2387      wall=    5.98s  cpu=    5.98s  mem=   22.9MB
+[ 13/100] heur045.gr  (n=391, m=11076)
+      kapoce  OK        k=5444      wall=   30.02s  cpu=   30.02s  mem=   22.9MB
+      goat    OK        k=5482      wall=    2.31s  cpu=    2.31s  mem=   33.0MB
+[ 14/100] heur055.gr  (n=449, m=10991)
+      kapoce  OK        k=3578      wall=   30.01s  cpu=   30.01s  mem=   23.4MB
+      goat    OK        k=3579      wall=    3.47s  cpu=    3.46s  mem=   23.4MB
+[ 15/100] heur141.gr  (n=2936, m=9775)
+      kapoce  OK        k=2080      wall=   30.01s  cpu=   30.01s  mem=   23.4MB
+      goat    OK        k=2109      wall=    0.45s  cpu=    0.44s  mem=   23.4MB
+[ 16/100] heur021.gr  (n=320, m=13507)
+      kapoce  OK        k=4707      wall=   30.01s  cpu=   30.01s  mem=   23.4MB
+      goat    OK        k=4707      wall=    1.45s  cpu=    1.45s  mem=   32.7MB
+[ 17/100] heur033.gr  (n=330, m=13861)
+      kapoce  OK        k=6996      wall=   30.02s  cpu=   30.02s  mem=   23.4MB
+      goat    OK        k=7014      wall=    1.38s  cpu=    1.38s  mem=   32.2MB
+[ 18/100] heur039.gr  (n=361, m=13593)
+      kapoce  OK        k=4456      wall=   30.01s  cpu=   30.01s  mem=   24.3MB
+      goat    OK        k=4457      wall=    1.97s  cpu=    1.97s  mem=   29.9MB
+[ 19/100] heur169.gr  (n=6474, m=12572)
+      kapoce  OK        k=11273     wall=   30.43s  cpu=   30.43s  mem=   24.3MB
+      goat    OK        k=11390     wall=    1.24s  cpu=    1.23s  mem=   24.3MB
+[ 20/100] heur015.gr  (n=300, m=15035)
+      kapoce  OK        k=7674      wall=   30.03s  cpu=   30.03s  mem=   24.3MB
+      goat    OK        k=7674      wall=    1.20s  cpu=    1.20s  mem=   44.2MB
+[ 21/100] heur067.gr  (n=533, m=14636)
+      kapoce  OK        k=2425      wall=   30.01s  cpu=   30.01s  mem=   24.3MB
+      goat    OK        k=2427      wall=    5.52s  cpu=    5.52s  mem=   24.5MB
+[ 22/100] heur081.gr  (n=871, m=14454)
+      kapoce  OK        k=6532      wall=   30.02s  cpu=   30.02s  mem=   24.3MB
+      goat    OK        k=6552      wall=   23.00s  cpu=   23.00s  mem=   53.0MB
+[ 23/100] heur017.gr  (n=300, m=15641)
+      kapoce  OK        k=6866      wall=   30.02s  cpu=   30.02s  mem=   24.5MB
+      goat    OK        k=6866      wall=    1.25s  cpu=    1.25s  mem=   45.5MB
+[ 24/100] heur087.gr  (n=885, m=15185)
+      kapoce  OK        k=3049      wall=   30.01s  cpu=   30.01s  mem=   24.5MB
+      goat    OK        k=3049      wall=   25.25s  cpu=   25.25s  mem=   46.3MB
+[ 25/100] heur023.gr  (n=329, m=16183)
+      kapoce  OK        k=5123      wall=   30.02s  cpu=   30.01s  mem=   24.5MB
+      goat    OK        k=5129      wall=    1.53s  cpu=    1.53s  mem=   40.9MB
+[ 26/100] heur073.gr  (n=601, m=17026)
+      kapoce  OK        k=6243      wall=   30.02s  cpu=   30.02s  mem=   24.5MB
+      goat    OK        k=6244      wall=    9.01s  cpu=    9.00s  mem=   41.8MB
+[ 27/100] heur035.gr  (n=345, m=17798)
+      kapoce  OK        k=2982      wall=   30.01s  cpu=   30.01s  mem=   24.5MB
+      goat    OK        k=2994      wall=    1.58s  cpu=    1.58s  mem=   26.7MB
+[ 28/100] heur167.gr  (n=5242, m=14484)
+      kapoce  OK        k=6050      wall=   30.02s  cpu=   30.01s  mem=   24.5MB
+      goat    OK        k=6162      wall=    1.02s  cpu=    1.02s  mem=   24.5MB
+[ 29/100] heur095.gr  (n=1051, m=17922)
+      kapoce  OK        k=3938      wall=   30.01s  cpu=   30.01s  mem=   24.5MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=   63.2MB   <- hasil bukan cluster graph (komponen 142 simpul punya 3810 edge, seharusnya 10011)
+[ 30/100] heur149.gr  (n=2939, m=17115)
+      kapoce  OK        k=3773      wall=   30.02s  cpu=   30.01s  mem=   24.5MB
+      goat    OK        k=3809      wall=    0.52s  cpu=    0.52s  mem=   24.5MB
+[ 31/100] heur043.gr  (n=374, m=20918)
+      kapoce  OK        k=9172      wall=   30.02s  cpu=   30.02s  mem=   24.5MB
+      goat    OK        k=9173      wall=    2.31s  cpu=    2.30s  mem=   60.4MB
+[ 32/100] heur013.gr  (n=250, m=22395)
+      kapoce  OK        k=5807      wall=   30.02s  cpu=   30.02s  mem=   26.2MB
+      goat    OK        k=5807      wall=    0.78s  cpu=    0.77s  mem=   46.1MB
+[ 33/100] heur059.gr  (n=491, m=21375)
+      kapoce  OK        k=11972     wall=   30.03s  cpu=   30.03s  mem=   26.2MB
+      goat    OK        k=11980     wall=    4.74s  cpu=    4.73s  mem=   83.2MB
+[ 34/100] heur041.gr  (n=361, m=25559)
+      kapoce  OK        k=3435      wall=   30.01s  cpu=   30.01s  mem=   26.2MB
+      goat    OK        k=3435      wall=    2.02s  cpu=    2.02s  mem=   35.3MB
+[ 35/100] heur107.gr  (n=1345, m=24217)
+      kapoce  OK        k=5154      wall=   30.02s  cpu=   30.01s  mem=   26.9MB
+      goat    OK        k=5175      wall=    0.24s  cpu=    0.23s  mem=   26.9MB
+[ 36/100] heur089.gr  (n=885, m=26076)
+      kapoce  OK        k=1915      wall=   30.01s  cpu=   30.01s  mem=   26.9MB
+      goat    OK        k=1916      wall=   26.14s  cpu=   26.14s  mem=   46.2MB
+[ 37/100] heur019.gr  (n=300, m=28765)
+      kapoce  OK        k=6978      wall=   30.02s  cpu=   30.02s  mem=   26.9MB
+      goat    OK        k=6978      wall=    1.33s  cpu=    1.33s  mem=   72.2MB
+[ 38/100] heur049.gr  (n=400, m=28650)
+      kapoce  OK        k=13915     wall=   30.04s  cpu=   30.04s  mem=   26.9MB
+      goat    OK        k=13927     wall=    2.95s  cpu=    2.94s  mem=  105.3MB
+[ 39/100] heur037.gr  (n=347, m=31752)
+      kapoce  OK        k=8563      wall=   30.03s  cpu=   30.02s  mem=   26.9MB
+      goat    OK        k=8563      wall=    2.06s  cpu=    2.06s  mem=   85.1MB
+[ 40/100] heur025.gr  (n=329, m=32168)
+      kapoce  OK        k=5050      wall=   30.02s  cpu=   30.02s  mem=   27.4MB
+      goat    OK        k=5055      wall=    1.64s  cpu=    1.64s  mem=   52.1MB
+[ 41/100] heur051.gr  (n=400, m=32613)
+      kapoce  OK        k=7249      wall=   30.02s  cpu=   30.02s  mem=   27.4MB
+      goat    OK        k=7249      wall=    2.73s  cpu=    2.72s  mem=   87.3MB
+[ 42/100] heur173.gr  (n=9877, m=25973)
+      kapoce  OK        k=15816     wall=   30.04s  cpu=   30.04s  mem=   27.4MB
+      goat    OK        k=16198     wall=    2.51s  cpu=    2.51s  mem=   27.4MB
+[ 43/100] heur047.gr  (n=391, m=33970)
+      kapoce  OK        k=14772     wall=   30.04s  cpu=   30.04s  mem=   27.4MB
+      goat    OK        k=14777     wall=    3.11s  cpu=    3.11s  mem=  115.8MB
+[ 44/100] heur071.gr  (n=551, m=33998)
+      kapoce  OK        k=14668     wall=   30.04s  cpu=   30.04s  mem=   27.4MB
+      goat    OK        k=14670     wall=    7.44s  cpu=    7.44s  mem=  117.2MB
+[ 45/100] heur077.gr  (n=620, m=35188)
+      kapoce  OK        k=15831     wall=   30.05s  cpu=   30.05s  mem=   27.4MB
+      goat    OK        k=15903     wall=    9.52s  cpu=    9.51s  mem=  113.4MB
+[ 46/100] heur091.gr  (n=926, m=35535)
+      kapoce  OK        k=22706     wall=   30.06s  cpu=   30.06s  mem=   27.5MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  182.2MB   <- hasil bukan cluster graph (komponen 6 simpul punya 14 edge, seharusnya 15)
+[ 47/100] heur113.gr  (n=1386, m=33470)
+      kapoce  OK        k=9350      wall=   30.03s  cpu=   30.03s  mem=   28.0MB
+      goat    OK        k=9376      wall=    0.29s  cpu=    0.29s  mem=   28.0MB
+[ 48/100] heur061.gr  (n=500, m=39849)
+      kapoce  OK        k=24970     wall=   30.06s  cpu=   30.06s  mem=   28.0MB
+      goat    OK        k=24990     wall=    6.20s  cpu=    6.20s  mem=  178.5MB
+[ 49/100] heur171.gr  (n=8717, m=31525)
+      kapoce  OK        k=27888     wall=   30.10s  cpu=   30.10s  mem=   30.3MB
+      goat    OK        k=28451     wall=    2.00s  cpu=    2.00s  mem=   30.3MB
+[ 50/100] heur083.gr  (n=871, m=39768)
+      kapoce  OK        k=12727     wall=   30.04s  cpu=   30.03s  mem=   30.3MB
+      goat    OK        k=12733     wall=   26.21s  cpu=   26.21s  mem=  109.9MB
+[ 51/100] heur103.gr  (n=1292, m=37325)
+      kapoce  OK        k=11665     wall=   30.03s  cpu=   30.03s  mem=   30.3MB
+      goat    OK        k=11718     wall=    0.26s  cpu=    0.25s  mem=   30.3MB
+[ 52/100] heur097.gr  (n=1051, m=39275)
+      kapoce  OK        k=4034      wall=   30.02s  cpu=   30.01s  mem=   30.3MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=   63.5MB   <- hasil bukan cluster graph (komponen 16 simpul punya 52 edge, seharusnya 120)
+[ 53/100] heur099.gr  (n=1190, m=41737)
+      kapoce  OK        k=15468     wall=   30.04s  cpu=   30.04s  mem=   30.3MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  122.5MB   <- hasil bukan cluster graph (komponen 795 simpul punya 35448 edge, seharusnya 315615)
+[ 54/100] heur127.gr  (n=2831, m=37570)
+      kapoce  OK        k=19801     wall=   30.05s  cpu=   30.05s  mem=   30.3MB
+      goat    OK        k=19958     wall=    0.59s  cpu=    0.58s  mem=   30.3MB
+[ 55/100] heur063.gr  (n=500, m=48884)
+      kapoce  OK        k=23652     wall=   30.06s  cpu=   30.06s  mem=   30.3MB
+      goat    OK        k=23652     wall=    6.46s  cpu=    6.45s  mem=  209.5MB
+[ 56/100] heur093.gr  (n=926, m=53620)
+      kapoce  OK        k=35181     wall=   30.09s  cpu=   30.09s  mem=   30.6MB
+      goat    NO_OUTPUT k=0         wall=   30.02s  cpu=   30.01s  mem=  256.9MB   <- hasil bukan cluster graph (komponen 926 simpul punya 53620 edge, seharusnya 428275)
+[ 57/100] heur117.gr  (n=2054, m=50179)
+      kapoce  OK        k=10051     wall=   30.03s  cpu=   30.03s  mem=   30.6MB
+      goat    OK        k=10078     wall=    0.40s  cpu=    0.40s  mem=   30.6MB
+[ 58/100] heur065.gr  (n=500, m=62268)
+      kapoce  OK        k=32390     wall=   30.08s  cpu=   30.08s  mem=   30.6MB
+      goat    OK        k=32395     wall=    6.87s  cpu=    6.87s  mem=  292.0MB
+[ 59/100] heur109.gr  (n=1345, m=56627)
+      kapoce  OK        k=21187     wall=   30.06s  cpu=   30.05s  mem=   33.3MB
+      goat    OK        k=21194     wall=    0.38s  cpu=    0.37s  mem=   33.3MB
+[ 60/100] heur135.gr  (n=2912, m=53737)
+      kapoce  OK        k=22888     wall=   30.06s  cpu=   30.06s  mem=   33.3MB
+      goat    OK        k=23064     wall=    0.66s  cpu=    0.65s  mem=   33.3MB
+[ 61/100] heur053.gr  (n=400, m=70027)
+      kapoce  OK        k=8908      wall=   30.04s  cpu=   30.03s  mem=   33.3MB
+      goat    OK        k=8908      wall=    3.32s  cpu=    3.31s  mem=  141.9MB
+[ 62/100] heur085.gr  (n=871, m=71770)
+      kapoce  OK        k=31469     wall=   30.08s  cpu=   30.08s  mem=   33.3MB
+      goat    OK        k=31551     wall=   29.00s  cpu=   28.99s  mem=  272.2MB
+[ 63/100] heur115.gr  (n=1386, m=66405)
+      kapoce  OK        k=25536     wall=   30.07s  cpu=   30.06s  mem=   33.4MB
+      goat    OK        k=25609     wall=    0.37s  cpu=    0.37s  mem=   33.6MB
+[ 64/100] heur177.gr  (n=22687, m=54705)
+      kapoce  OK        k=48405     wall=   30.12s  cpu=   30.12s  mem=   33.6MB
+      goat    OK        k=49110     wall=    7.98s  cpu=    7.98s  mem=   33.6MB
+[ 65/100] heur123.gr  (n=2362, m=71531)
+      kapoce  OK        k=13296     wall=   30.04s  cpu=   30.03s  mem=   33.6MB
+      goat    OK        k=13370     wall=    0.49s  cpu=    0.49s  mem=   33.6MB
+[ 66/100] heur119.gr  (n=2054, m=76550)
+      kapoce  OK        k=17431     wall=   30.05s  cpu=   30.05s  mem=   33.6MB
+      goat    OK        k=17519     wall=    0.46s  cpu=    0.46s  mem=   33.6MB
+[ 67/100] heur151.gr  (n=2939, m=76493)
+      kapoce  OK        k=38766     wall=   30.09s  cpu=   30.09s  mem=   33.6MB
+      goat    OK        k=38986     wall=    0.72s  cpu=    0.72s  mem=   33.6MB
+[ 68/100] heur105.gr  (n=1292, m=84278)
+      kapoce  OK        k=26931     wall=   30.07s  cpu=   30.07s  mem=   33.6MB
+      goat    OK        k=26952     wall=    0.38s  cpu=    0.37s  mem=   36.2MB
+[ 69/100] heur101.gr  (n=1190, m=91104)
+      kapoce  OK        k=23295     wall=   30.06s  cpu=   30.06s  mem=   36.2MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  239.2MB   <- hasil bukan cluster graph (komponen 1190 simpul punya 91104 edge, seharusnya 707455)
+[ 70/100] heur125.gr  (n=2362, m=108147)
+      kapoce  OK        k=32353     wall=   30.08s  cpu=   30.08s  mem=   36.2MB
+      goat    OK        k=32424     wall=    0.68s  cpu=    0.68s  mem=   36.8MB
+[ 71/100] heur175.gr  (n=12008, m=118489)
+      kapoce  OK        k=46135     wall=   30.16s  cpu=   30.15s  mem=   36.8MB
+      goat    OK        k=46622     wall=    3.63s  cpu=    3.63s  mem=   40.7MB
+[ 72/100] heur079.gr  (n=620, m=163863)
+      kapoce  OK        k=27073     wall=   30.07s  cpu=   30.07s  mem=   41.2MB
+      goat    OK        k=27073     wall=   12.53s  cpu=   12.53s  mem=  500.5MB
+[ 73/100] heur111.gr  (n=1345, m=164203)
+      kapoce  OK        k=68490     wall=   30.17s  cpu=   30.17s  mem=   50.4MB
+      goat    OK        k=68710     wall=    0.62s  cpu=    0.62s  mem=   50.4MB
+[ 74/100] heur121.gr  (n=2054, m=161088)
+      kapoce  OK        k=66386     wall=   30.16s  cpu=   30.16s  mem=   50.4MB
+      goat    OK        k=66446     wall=    0.85s  cpu=    0.85s  mem=   50.4MB
+[ 75/100] heur179.gr  (n=36692, m=183831)
+      kapoce  OK        k=150473    wall=   30.40s  cpu=   30.39s  mem=   50.4MB
+      goat    OK        k=151586    wall=   21.41s  cpu=   21.41s  mem=   65.6MB
+[ 76/100] heur163.gr  (n=3387, m=197318)
+      kapoce  OK        k=59141     wall=   30.15s  cpu=   30.14s  mem=   55.0MB
+      goat    OK        k=59192     wall=    1.10s  cpu=    1.10s  mem=   59.1MB
+[ 77/100] heur143.gr  (n=2936, m=232022)
+      kapoce  OK        k=157229    wall=   30.45s  cpu=   30.44s  mem=   59.1MB
+      goat    OK        k=157859    wall=    1.87s  cpu=    1.87s  mem=   59.1MB
+[ 78/100] heur153.gr  (n=2939, m=288774)
+      kapoce  OK        k=178834    wall=   30.54s  cpu=   30.53s  mem=   63.5MB
+      goat    OK        k=179285    wall=    1.92s  cpu=    1.92s  mem=   65.9MB
+[ 79/100] heur181.gr  (n=77351, m=327429)
+      kapoce  OK        k=305750    wall=   30.75s  cpu=   30.74s  mem=   65.9MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.00s  mem=   90.0MB   <- hasil bukan cluster graph (komponen 77351 simpul punya 327429 edge, seharusnya 2991549925)
+[ 80/100] heur185.gr  (n=82141, m=348590)
+      kapoce  OK        k=325125    wall=   30.80s  cpu=   30.80s  mem=   90.0MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  107.6MB   <- hasil bukan cluster graph (komponen 82141 simpul punya 348590 edge, seharusnya 3373530870)
+[ 81/100] heur187.gr  (n=131829, m=501498)
+      kapoce  OK        k=463330    wall=   31.19s  cpu=   31.19s  mem=  107.6MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  120.2MB   <- hasil bukan cluster graph (komponen 3 simpul punya 2 edge, seharusnya 3)
+[ 82/100] heur165.gr  (n=3387, m=601686)
+      kapoce  OK        k=314327    wall=   30.76s  cpu=   30.75s  mem=  120.2MB
+      goat    OK        k=314359    wall=    3.12s  cpu=    3.12s  mem=  120.2MB
+[ 83/100] heur129.gr  (n=2831, m=689265)
+      kapoce  OK        k=485218    wall=   31.15s  cpu=   31.15s  mem=  120.2MB
+      goat    OK        k=485406    wall=    4.99s  cpu=    4.99s  mem=  151.6MB
+[ 84/100] heur137.gr  (n=2912, m=745066)
+      kapoce  OK        k=510453    wall=   31.21s  cpu=   31.20s  mem=  151.6MB
+      goat    OK        k=510696    wall=    5.45s  cpu=    5.45s  mem=  154.0MB
+[ 85/100] heur155.gr  (n=2939, m=875079)
+      kapoce  OK        k=539003    wall=   31.28s  cpu=   31.27s  mem=  154.0MB
+      goat    OK        k=539365    wall=    5.57s  cpu=    5.57s  mem=  159.0MB
+[ 86/100] heur189.gr  (n=262111, m=899792)
+      kapoce  OK        k=541150    wall=   31.38s  cpu=   31.38s  mem=  159.0MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  188.6MB   <- hasil bukan cluster graph (komponen 262111 simpul punya 899792 edge, seharusnya 34350957105)
+[ 87/100] heur193.gr  (n=334863, m=925872)
+      kapoce  OK        k=612805    wall=   31.66s  cpu=   31.66s  mem=  188.6MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  195.8MB   <- hasil bukan cluster graph (komponen 334863 simpul punya 925872 edge, seharusnya 56066446953)
+[ 88/100] heur191.gr  (n=317080, m=1049866)
+      kapoce  OK        k=607020    wall=   31.58s  cpu=   31.58s  mem=  195.8MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  199.8MB   <- hasil bukan cluster graph (komponen 317080 simpul punya 1049866 edge, seharusnya 50269704660)
+[ 89/100] heur183.gr  (n=81306, m=1342296)
+      kapoce  OK        k=1068766   wall=   32.77s  cpu=   32.76s  mem=  199.8MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  305.8MB   <- hasil bukan cluster graph (komponen 81306 simpul punya 1342296 edge, seharusnya 3305292165)
+[ 90/100] heur157.gr  (n=2939, m=2064822)
+      kapoce  OK        k=961446    wall=   32.31s  cpu=   32.30s  mem=  305.8MB
+      goat    OK        k=961449    wall=    6.61s  cpu=    6.61s  mem=  336.5MB
+[ 91/100] heur145.gr  (n=2936, m=2065631)
+      kapoce  OK        k=1094791   wall=   32.71s  cpu=   32.71s  mem=  336.5MB
+      goat    OK        k=1094793   wall=    7.98s  cpu=    7.97s  mem=  336.5MB
+[ 92/100] heur197.gr  (n=1088092, m=1541898)
+      kapoce  OK        k=945132    wall=   32.60s  cpu=   32.60s  mem=  336.5MB
+      goat    NO_OUTPUT k=0         wall=   30.02s  cpu=   30.01s  mem=  336.5MB   <- hasil bukan cluster graph (komponen 14 simpul punya 15 edge, seharusnya 91)
+[ 93/100] heur199.gr  (n=1379917, m=1921660)
+      kapoce  OK        k=1165436   wall=   33.38s  cpu=   33.37s  mem=  336.5MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.01s  mem=  396.5MB   <- hasil bukan cluster graph (komponen 4 simpul punya 4 edge, seharusnya 6)
+[ 94/100] heur131.gr  (n=2831, m=3353846)
+      kapoce  OK        k=652019    wall=   31.64s  cpu=   31.64s  mem=  396.5MB
+      goat    OK        k=652019    wall=    5.10s  cpu=    5.09s  mem=  527.3MB
+[ 95/100] heur195.gr  (n=403394, m=2443408)
+      kapoce  OK        k=1648805   wall=   34.13s  cpu=   34.12s  mem=  527.3MB
+      goat    NO_OUTPUT k=0         wall=   30.01s  cpu=   30.00s  mem=  527.3MB   <- hasil bukan cluster graph (komponen 403364 simpul punya 2443311 edge, seharusnya 81351056566)
+[ 96/100] heur139.gr  (n=2912, m=3515629)
+      kapoce  OK        k=722787    wall=   31.88s  cpu=   31.87s  mem=  527.3MB
+      goat    OK        k=722787    wall=    5.40s  cpu=    5.40s  mem=  534.3MB
+[ 97/100] heur159.gr  (n=2939, m=3533156)
+      kapoce  OK        k=784235    wall=   32.04s  cpu=   32.04s  mem=  534.3MB
+      goat    OK        k=784235    wall=    5.60s  cpu=    5.60s  mem=  536.7MB
+[ 98/100] heur133.gr  (n=2831, m=4005420)
+      kapoce  OK        k=445       wall=   30.16s  cpu=   30.16s  mem=  536.7MB
+      goat    OK        k=445       wall=    3.28s  cpu=    3.28s  mem=  536.7MB
+[ 99/100] heur147.gr  (n=2936, m=4160168)
+      kapoce  OK        k=148412    wall=   30.73s  cpu=   30.73s  mem=  536.7MB
+      goat    OK        k=148412    wall=    4.24s  cpu=    4.24s  mem=  536.7MB
+[100/100] heur161.gr  (n=2939, m=4295123)
+      kapoce  OK        k=22268     wall=   30.09s  cpu=   30.09s  mem=  536.7MB
+      goat    OK        k=22268     wall=    3.51s  cpu=    3.51s  mem=  536.7MB
+
+==============================================================================================================
+HASIL PER INSTANCE - HEURISTIC TRACK (timeout 30 s)
+==============================================================================================================
+instance          n        m    s_min  kapoce status  kapoce k  kapoce skor  kapoce t(s)  goat status   goat k  goat skor  goat t(s)
+----------  -------  -------  -------  -------------  --------  -----------  -----------  -----------  -------  ---------  ---------
+heur001.gr       10       31       10             OK        10       100.00          0.7           OK       10     100.00        0.0
+heur009.gr      250     1450      697             OK       697       100.00         24.5           OK      702      99.29        0.5
+heur027.gr      330     2256     1081             OK      1081       100.00         30.0           OK     1119      96.60        1.2
+heur003.gr      120     2588     1481             OK      1481       100.00         26.9           OK     1485      99.73        0.1
+heur005.gr      160     4015     2434             OK      2434       100.00         30.0           OK     2434     100.00        0.2
+heur029.gr      330     4329     2159             OK      2159       100.00         30.0           OK     2226      96.99        1.2
+heur075.gr      620     3992     2529             OK      2529       100.00         30.0           OK     2556      98.94        7.6
+heur007.gr      200     6731     4198             OK      4198       100.00         30.0           OK     4207      99.79        0.4
+heur057.gr      491     5958     2820             OK      2820       100.00         30.0           OK     2831      99.61        4.3
+heur011.gr      250     6574     1761             OK      1761       100.00         30.0           OK     1761     100.00        0.6
+heur031.gr      330     7270     3684             OK      3684       100.00         30.0           OK     3716      99.14        1.3
+heur069.gr      551     7608     2387             OK      2387       100.00         30.0           OK     2387     100.00        6.0
+heur045.gr      391    11076     5444             OK      5444       100.00         30.0           OK     5482      99.31        2.3
+heur055.gr      449    10991     3578             OK      3578       100.00         30.0           OK     3579      99.97        3.5
+heur141.gr     2936     9775     2080             OK      2080       100.00         30.0           OK     2109      98.62        0.4
+heur021.gr      320    13507     4707             OK      4707       100.00         30.0           OK     4707     100.00        1.5
+heur033.gr      330    13861     6996             OK      6996       100.00         30.0           OK     7014      99.74        1.4
+heur039.gr      361    13593     4456             OK      4456       100.00         30.0           OK     4457      99.98        2.0
+heur169.gr     6474    12572    11273             OK     11273       100.00         30.4           OK    11390      98.97        1.2
+heur015.gr      300    15035     7674             OK      7674       100.00         30.0           OK     7674     100.00        1.2
+heur067.gr      533    14636     2425             OK      2425       100.00         30.0           OK     2427      99.92        5.5
+heur081.gr      871    14454     6532             OK      6532       100.00         30.0           OK     6552      99.69       23.0
+heur017.gr      300    15641     6866             OK      6866       100.00         30.0           OK     6866     100.00        1.2
+heur087.gr      885    15185     3049             OK      3049       100.00         30.0           OK     3049     100.00       25.2
+heur023.gr      329    16183     5123             OK      5123       100.00         30.0           OK     5129      99.88        1.5
+heur073.gr      601    17026     6243             OK      6243       100.00         30.0           OK     6244      99.98        9.0
+heur035.gr      345    17798     2982             OK      2982       100.00         30.0           OK     2994      99.60        1.6
+heur167.gr     5242    14484     6050             OK      6050       100.00         30.0           OK     6162      98.18        1.0
+heur095.gr     1051    17922     3938             OK      3938       100.00         30.0    NO_OUTPUT        -       0.00       30.0
+heur149.gr     2939    17115     3773             OK      3773       100.00         30.0           OK     3809      99.05        0.5
+heur043.gr      374    20918     9172             OK      9172       100.00         30.0           OK     9173      99.99        2.3
+heur013.gr      250    22395     5807             OK      5807       100.00         30.0           OK     5807     100.00        0.8
+heur059.gr      491    21375    11972             OK     11972       100.00         30.0           OK    11980      99.93        4.7
+heur041.gr      361    25559     3435             OK      3435       100.00         30.0           OK     3435     100.00        2.0
+heur107.gr     1345    24217     5154             OK      5154       100.00         30.0           OK     5175      99.59        0.2
+heur089.gr      885    26076     1915             OK      1915       100.00         30.0           OK     1916      99.95       26.1
+heur019.gr      300    28765     6978             OK      6978       100.00         30.0           OK     6978     100.00        1.3
+heur049.gr      400    28650    13915             OK     13915       100.00         30.0           OK    13927      99.91        2.9
+heur037.gr      347    31752     8563             OK      8563       100.00         30.0           OK     8563     100.00        2.1
+heur025.gr      329    32168     5050             OK      5050       100.00         30.0           OK     5055      99.90        1.6
+heur051.gr      400    32613     7249             OK      7249       100.00         30.0           OK     7249     100.00        2.7
+heur173.gr     9877    25973    15816             OK     15816       100.00         30.0           OK    16198      97.64        2.5
+heur047.gr      391    33970    14772             OK     14772       100.00         30.0           OK    14777      99.97        3.1
+heur071.gr      551    33998    14668             OK     14668       100.00         30.0           OK    14670      99.99        7.4
+heur077.gr      620    35188    15831             OK     15831       100.00         30.1           OK    15903      99.55        9.5
+heur091.gr      926    35535    22706             OK     22706       100.00         30.1    NO_OUTPUT        -       0.00       30.0
+heur113.gr     1386    33470     9350             OK      9350       100.00         30.0           OK     9376      99.72        0.3
+heur061.gr      500    39849    24970             OK     24970       100.00         30.1           OK    24990      99.92        6.2
+heur171.gr     8717    31525    27888             OK     27888       100.00         30.1           OK    28451      98.02        2.0
+heur083.gr      871    39768    12727             OK     12727       100.00         30.0           OK    12733      99.95       26.2
+heur103.gr     1292    37325    11665             OK     11665       100.00         30.0           OK    11718      99.55        0.3
+heur097.gr     1051    39275     4034             OK      4034       100.00         30.0    NO_OUTPUT        -       0.00       30.0
+heur099.gr     1190    41737    15468             OK     15468       100.00         30.0    NO_OUTPUT        -       0.00       30.0
+heur127.gr     2831    37570    19801             OK     19801       100.00         30.0           OK    19958      99.21        0.6
+heur063.gr      500    48884    23652             OK     23652       100.00         30.1           OK    23652     100.00        6.5
+heur093.gr      926    53620    35181             OK     35181       100.00         30.1    NO_OUTPUT        -       0.00       30.0
+heur117.gr     2054    50179    10051             OK     10051       100.00         30.0           OK    10078      99.73        0.4
+heur065.gr      500    62268    32390             OK     32390       100.00         30.1           OK    32395      99.98        6.9
+heur109.gr     1345    56627    21187             OK     21187       100.00         30.1           OK    21194      99.97        0.4
+heur135.gr     2912    53737    22888             OK     22888       100.00         30.1           OK    23064      99.24        0.7
+heur053.gr      400    70027     8908             OK      8908       100.00         30.0           OK     8908     100.00        3.3
+heur085.gr      871    71770    31469             OK     31469       100.00         30.1           OK    31551      99.74       29.0
+heur115.gr     1386    66405    25536             OK     25536       100.00         30.1           OK    25609      99.71        0.4
+heur177.gr    22687    54705    48405             OK     48405       100.00         30.1           OK    49110      98.56        8.0
+heur123.gr     2362    71531    13296             OK     13296       100.00         30.0           OK    13370      99.45        0.5
+heur119.gr     2054    76550    17431             OK     17431       100.00         30.1           OK    17519      99.50        0.5
+heur151.gr     2939    76493    38766             OK     38766       100.00         30.1           OK    38986      99.44        0.7
+heur105.gr     1292    84278    26931             OK     26931       100.00         30.1           OK    26952      99.92        0.4
+heur101.gr     1190    91104    23295             OK     23295       100.00         30.1    NO_OUTPUT        -       0.00       30.0
+heur125.gr     2362   108147    32353             OK     32353       100.00         30.1           OK    32424      99.78        0.7
+heur175.gr    12008   118489    46135             OK     46135       100.00         30.2           OK    46622      98.96        3.6
+heur079.gr      620   163863    27073             OK     27073       100.00         30.1           OK    27073     100.00       12.5
+heur111.gr     1345   164203    68490             OK     68490       100.00         30.2           OK    68710      99.68        0.6
+heur121.gr     2054   161088    66386             OK     66386       100.00         30.2           OK    66446      99.91        0.9
+heur179.gr    36692   183831   150473             OK    150473       100.00         30.4           OK   151586      99.27       21.4
+heur163.gr     3387   197318    59141             OK     59141       100.00         30.1           OK    59192      99.91        1.1
+heur143.gr     2936   232022   157229             OK    157229       100.00         30.4           OK   157859      99.60        1.9
+heur153.gr     2939   288774   178834             OK    178834       100.00         30.5           OK   179285      99.75        1.9
+heur181.gr    77351   327429   305750             OK    305750       100.00         30.7    NO_OUTPUT        -       0.00       30.0
+heur185.gr    82141   348590   325125             OK    325125       100.00         30.8    NO_OUTPUT        -       0.00       30.0
+heur187.gr   131829   501498   463330             OK    463330       100.00         31.2    NO_OUTPUT        -       0.00       30.0
+heur165.gr     3387   601686   314327             OK    314327       100.00         30.8           OK   314359      99.99        3.1
+heur129.gr     2831   689265   485218             OK    485218       100.00         31.1           OK   485406      99.96        5.0
+heur137.gr     2912   745066   510453             OK    510453       100.00         31.2           OK   510696      99.95        5.5
+heur155.gr     2939   875079   539003             OK    539003       100.00         31.3           OK   539365      99.93        5.6
+heur189.gr   262111   899792   541150             OK    541150       100.00         31.4    NO_OUTPUT        -       0.00       30.0
+heur193.gr   334863   925872   612805             OK    612805       100.00         31.7    NO_OUTPUT        -       0.00       30.0
+heur191.gr   317080  1049866   607020             OK    607020       100.00         31.6    NO_OUTPUT        -       0.00       30.0
+heur183.gr    81306  1342296  1068766             OK   1068766       100.00         32.8    NO_OUTPUT        -       0.00       30.0
+heur157.gr     2939  2064822   961446             OK    961446       100.00         32.3           OK   961449     100.00        6.6
+heur145.gr     2936  2065631  1094791             OK   1094791       100.00         32.7           OK  1094793     100.00        8.0
+heur197.gr  1088092  1541898   945132             OK    945132       100.00         32.6    NO_OUTPUT        -       0.00       30.0
+heur199.gr  1379917  1921660  1165436             OK   1165436       100.00         33.4    NO_OUTPUT        -       0.00       30.0
+heur131.gr     2831  3353846   652019             OK    652019       100.00         31.6           OK   652019     100.00        5.1
+heur195.gr   403394  2443408  1648805             OK   1648805       100.00         34.1    NO_OUTPUT        -       0.00       30.0
+heur139.gr     2912  3515629   722787             OK    722787       100.00         31.9           OK   722787     100.00        5.4
+heur159.gr     2939  3533156   784235             OK    784235       100.00         32.0           OK   784235     100.00        5.6
+heur133.gr     2831  4005420      445             OK       445       100.00         30.2           OK      445     100.00        3.3
+heur147.gr     2936  4160168   148412             OK    148412       100.00         30.7           OK   148412     100.00        4.2
+heur161.gr     2939  4295123    22268             OK     22268       100.00         30.1           OK    22268     100.00        3.5
+
+==============================================================================================================
+PERINGKAT (skor total PACE = rata-rata skor instance, maks 100)
+==============================================================================================================
+rank  solver  skor total  instance terbaik  menang langsung  tanpa solusi valid  invalid  no output  crash  rata2 galat (%)  rata2 waktu (s)  mem max (MB)
+----  ------  ----------  ----------------  ---------------  ------------------  -------  ---------  -----  ---------------  ---------------  ------------
+   1  kapoce    100.0000           100/100               62                   0        0          0      0           0.0000             30.0           537
+   2  goat       83.6774            22/100                0                  16        0         16      0           0.3899              8.5           537
+
+Catatan: skor = 100 * s_min / s; s_min dari solver yang dijalankan.
+Catatan: 'menang langsung' = instance di mana kedua solver valid dan solver ini lebih sedikit edit.
+Catatan: 'rata2 galat' = rata-rata (s / s_min - 1) * 100% pada instance valid dengan s_min > 0.
+
+Ringkasan disimpan: /home/dika/Tugas/DAL/hasil/heuristic/summary_heuristic_20261228_063910.txt
+CSV mentah        : /home/dika/Tugas/DAL/hasil/heuristic/results_heuristic_20261228_063910.csv

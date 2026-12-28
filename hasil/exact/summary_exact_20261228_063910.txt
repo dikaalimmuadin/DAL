@@ -1,0 +1,116 @@
+====================================================================================================
+HASIL PER INSTANCE - EXACT TRACK (timeout 60 s)
+====================================================================================================
+instance       n       m  kapoce status  kapoce k  kapoce t(s)  goat status  goat k  goat t(s)  cek optimal
+-----------  ---  ------  -------------  --------  -----------  -----------  ------  ---------  -----------
+exact001.gr   10      11         SOLVED         3         0.01       SOLVED       3       0.01         sama
+exact003.gr   20      73         SOLVED        42         0.14       SOLVED      42       0.03         sama
+exact005.gr   20      97         SOLVED        46         0.03       SOLVED      46       0.02         sama
+exact007.gr   30     147         SOLVED        86         1.35       SOLVED      86       0.38         sama
+exact009.gr   30     175         SOLVED        90         0.25       SOLVED      90       0.05         sama
+exact011.gr   30     291         SOLVED        81         0.24       SOLVED      81       0.01         sama
+exact013.gr   40     297         SOLVED       181        32.91      TIMEOUT       -      60.01            -
+exact015.gr   40     360         SOLVED       164         0.61       SOLVED     164       0.17         sama
+exact017.gr   50     385         SOLVED       236        24.14      TIMEOUT       -      60.01            -
+exact019.gr   50     489        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact079.gr  159     433         SOLVED        48         0.18       SOLVED      48       0.20         sama
+exact057.gr  121     486         SOLVED       122         0.20       SOLVED     122       0.10         sama
+exact097.gr  184     468         SOLVED        95         0.24       SOLVED      95       0.28         sama
+exact061.gr  129     613         SOLVED       116         0.22       SOLVED     116       0.11         sama
+exact023.gr   60     676         SOLVED       281         0.74       SOLVED     281       0.32         sama
+exact107.gr  204     632         SOLVED       274         0.81      TIMEOUT       -      60.02            -
+exact027.gr   70     795         SOLVED       432         1.46      TIMEOUT       -      60.01            -
+exact021.gr   50     872         SOLVED       322         0.09       SOLVED     322      11.86         sama
+exact029.gr   70    1011         SOLVED       509         0.28       SOLVED     509      10.02         sama
+exact025.gr   60    1053         SOLVED       439         0.03       SOLVED     439       1.57         sama
+exact131.gr  221    1091         SOLVED       386         1.06      TIMEOUT       -      60.01            -
+exact037.gr   90    1330         SOLVED       703         6.67      TIMEOUT       -      60.01            -
+exact033.gr   80    1348         SOLVED       672         0.34      TIMEOUT       -      60.01            -
+exact075.gr  144    1191         SOLVED       132         0.03       SOLVED     132       0.15         sama
+exact039.gr   90    1456         SOLVED       665         0.29       SOLVED     665      14.05         sama
+exact031.gr   70    1596         SOLVED       285         0.02       SOLVED     285       0.03         sama
+exact155.gr  263    1295         SOLVED        63         0.38       SOLVED      63       0.88         sama
+exact099.gr  184    1367         SOLVED       650         7.73      TIMEOUT       -      60.01            -
+exact179.gr  330    1370        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact043.gr  100    1624        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact141.gr  250    1450         SOLVED       697         6.04      TIMEOUT       -      60.02            -
+exact185.gr  347    1456         SOLVED       203         0.56       SOLVED     203       1.80         sama
+exact035.gr   80    1831         SOLVED       385         0.03       SOLVED     385       0.05         sama
+exact089.gr  171    1623         SOLVED       534         0.57      TIMEOUT       -      60.01            -
+exact049.gr  113    1896         SOLVED       854         0.57      TIMEOUT       -      60.01            -
+exact045.gr  100    1981         SOLVED      1085        52.66      TIMEOUT       -      60.01            -
+exact115.gr  211    1705         SOLVED       306         0.57       SOLVED     306       1.16         sama
+exact119.gr  213    1826         SOLVED       184         0.32       SOLVED     184       0.51         sama
+exact173.gr  313    1764         SOLVED       100         0.44       SOLVED     100       1.45         sama
+exact059.gr  121    2174         SOLVED       976         1.34      TIMEOUT       -      60.01            -
+exact041.gr   90    2319         SOLVED       184         0.03       SOLVED     184       0.05         sama
+exact051.gr  120    2251        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact161.gr  279    2000         SOLVED       333         0.64       SOLVED     333       1.16         sama
+exact123.gr  215    2070         SOLVED       416         0.54       SOLVED     416       0.48         sama
+exact063.gr  129    2476         SOLVED       665         0.28      TIMEOUT       -      60.01            -
+exact053.gr  120    2588        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact067.gr  139    2877         SOLVED       792         0.45       SOLVED     792       3.47         sama
+exact069.gr  140    2915        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact047.gr  100    3274         SOLVED       749         0.05       SOLVED     749       0.69         sama
+exact077.gr  144    3089         SOLVED        78         0.19       SOLVED      78       0.15         sama
+exact127.gr  216    3070         SOLVED       130         0.56       SOLVED     130       0.50         sama
+exact181.gr  330    3253        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact055.gr  120    3723         SOLVED      1410         1.04      TIMEOUT       -      60.01            -
+exact135.gr  232    3633         SOLVED       772         0.35       SOLVED     772      27.58         sama
+exact157.gr  263    3422         SOLVED      1117         2.08      TIMEOUT       -      60.01            -
+exact081.gr  159    3752         SOLVED      2042        19.01      TIMEOUT       -      60.01            -
+exact175.gr  313    3516         SOLVED       557         1.28       SOLVED     557       1.67         sama
+exact143.gr  250    3813         SOLVED      1475         2.92      TIMEOUT       -      60.01            -
+exact071.gr  140    4298         SOLVED      2131        11.78      TIMEOUT       -      60.01            -
+exact083.gr  160    4259        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact195.gr  620    3992        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact091.gr  180    4602        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact073.gr  140    5137         SOLVED      1612         0.11       SOLVED    1612       0.18         sama
+exact137.gr  232    5578         SOLVED        16         0.06       SOLVED      16       0.59         sama
+exact085.gr  160    5705         SOLVED      1047         0.11       SOLVED    1047       5.13         sama
+exact183.gr  330    5613        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact163.gr  279    5825         SOLVED      1538         1.12      TIMEOUT       -      60.02            -
+exact109.gr  204    6212         SOLVED      2436         1.34      TIMEOUT       -      60.01            -
+exact093.gr  180    6502        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact101.gr  200    6731        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact117.gr  211    6633         SOLVED      2777         5.03      TIMEOUT       -      60.01            -
+exact121.gr  213    6773         SOLVED       742         0.13       SOLVED     742       1.14         sama
+exact145.gr  250    6574         SOLVED      1761         0.37      TIMEOUT       -      60.01            -
+exact125.gr  215    6896         SOLVED      1413         0.24       SOLVED    1413      17.78         sama
+exact103.gr  200    7081        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact129.gr  216    6964         SOLVED      2211         1.17      TIMEOUT       -      60.01            -
+exact065.gr  129    8112         SOLVED       128         0.06       SOLVED     128       0.12         sama
+exact095.gr  180    7945         SOLVED       358         0.10       SOLVED     358       0.30         sama
+exact187.gr  347    7500         SOLVED      3814         8.64      TIMEOUT       -      60.02            -
+exact087.gr  160    9200         SOLVED      3243         0.94      TIMEOUT       -      60.01            -
+exact147.gr  250   11421         SOLVED      3975         0.77      TIMEOUT       -      60.01            -
+exact105.gr  200   12309        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact111.gr  204   12271         SOLVED      2412         2.09       SOLVED    2412      15.63         sama
+exact167.gr  300   14191        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact177.gr  313   14634         SOLVED      4089         1.73      TIMEOUT       -      60.01            -
+exact169.gr  300   15456        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact139.gr  232   17300         SOLVED      5514         1.32      TIMEOUT       -      60.02            -
+exact133.gr  221   18291         SOLVED      4836         2.61      TIMEOUT       -      60.01            -
+exact113.gr  204   19608         SOLVED       999         0.21       SOLVED     999       0.51         sama
+exact159.gr  263   20837         SOLVED      1483         0.53       SOLVED    1483       1.08         sama
+exact149.gr  250   22395         SOLVED      5807         0.51      TIMEOUT       -      60.01            -
+exact165.gr  279   24777         SOLVED      6094         1.05      TIMEOUT       -      60.01            -
+exact171.gr  300   25919         SOLVED      2901         0.47       SOLVED    2901       1.50         sama
+exact151.gr  250   29867         SOLVED      1258         0.27       SOLVED    1258       0.94         sama
+exact153.gr  250   31119         SOLVED         6         0.20       SOLVED       6       0.78         sama
+exact191.gr  400   31201        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact189.gr  347   31752         SOLVED      8563         5.61      TIMEOUT       -      60.02            -
+exact197.gr  620   35188        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact193.gr  400   42153        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact199.gr  620  163863         SOLVED     27073         5.83      TIMEOUT       -      60.04            -
+
+====================================================================================================
+PERINGKAT (kriteria PACE: jumlah solved, seri -> total waktu)
+====================================================================================================
+rank  solver  solved  total waktu solved (s)  waktu + penalti timeout (s)  timeout  invalid  crash  tidak optimal  mem max (MB)
+----  ------  ------  ----------------------  ---------------------------  -------  -------  -----  -------------  ------------
+   1  kapoce  80/100                  227.33                      1427.33       20        0      0              0            57
+   2  goat    46/100                  126.65                      3366.65       54        0      0              0           513
+
+Catatan: 'tidak optimal' dinilai relatif terhadap solusi terbaik di antara solver yang dijalankan.
+Catatan: waktu = wall-clock; 'waktu + penalti' menghitung tiap instance gagal sebagai 60 s.

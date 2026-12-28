@@ -1,0 +1,24 @@
+Validasi solusi | 20261228_194727
+Total file: 200
+
+goat: total=100  valid=84  invalid=16  instance_tidak_ada=0
+    rata-rata k (valid) = 91796.77   min k = 10   maks k = 1094793
+    INVALID heur091.gr: hasil bukan cluster graph (komponen 6 simpul punya 14 edge, seharusnya 15)
+    INVALID heur093.gr: hasil bukan cluster graph (komponen 926 simpul punya 53620 edge, seharusnya 428275)
+    INVALID heur095.gr: hasil bukan cluster graph (komponen 142 simpul punya 3810 edge, seharusnya 10011)
+    INVALID heur097.gr: hasil bukan cluster graph (komponen 16 simpul punya 52 edge, seharusnya 120)
+    INVALID heur099.gr: hasil bukan cluster graph (komponen 795 simpul punya 35448 edge, seharusnya 315615)
+    INVALID heur101.gr: hasil bukan cluster graph (komponen 1190 simpul punya 91104 edge, seharusnya 707455)
+    INVALID heur181.gr: hasil bukan cluster graph (komponen 77351 simpul punya 327429 edge, seharusnya 2991549925)
+    INVALID heur183.gr: hasil bukan cluster graph (komponen 81306 simpul punya 1342296 edge, seharusnya 3305292165)
+    INVALID heur185.gr: hasil bukan cluster graph (komponen 82141 simpul punya 348590 edge, seharusnya 3373530870)
+    INVALID heur187.gr: hasil bukan cluster graph (komponen 3 simpul punya 2 edge, seharusnya 3)
+    INVALID heur189.gr: hasil bukan cluster graph (komponen 262111 simpul punya 899792 edge, seharusnya 34350957105)
+    INVALID heur191.gr: hasil bukan cluster graph (komponen 317080 simpul punya 1049866 edge, seharusnya 50269704660)
+    INVALID heur193.gr: hasil bukan cluster graph (komponen 334863 simpul punya 925872 edge, seharusnya 56066446953)
+    INVALID heur195.gr: hasil bukan cluster graph (komponen 403364 simpul punya 2443311 edge, seharusnya 81351056566)
+    INVALID heur197.gr: hasil bukan cluster graph (komponen 14 simpul punya 15 edge, seharusnya 91)
+    INVALID heur199.gr: hasil bukan cluster graph (komponen 4 simpul punya 4 edge, seharusnya 6)
+
+kapoce: total=100  valid=100  invalid=0  instance_tidak_ada=0
+    rata-rata k (valid) = 154915.59   min k = 10   maks k = 1648805

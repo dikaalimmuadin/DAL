@@ -1,0 +1,427 @@
+Track     : exact
+Timeout   : 60 s per instance (grace 2 s)
+Instance  : 100 file (sumber: kapoce)
+kapoce    : /home/dika/Tugas/DAL/kapoce/build/exact   (cwd: /home/dika/Tugas/DAL/kapoce/config)
+goat      : /home/dika/Tugas/DAL/goat/exact/exe_exact/main_exact   (cwd: /home/dika/Tugas/DAL/goat/exact)
+CSV       : /home/dika/Tugas/DAL/hasil/exact/results_exact_20261228_063910.csv
+
+[  1/100] exact001.gr  (n=10, m=11)
+      kapoce  SOLVED    k=3         wall=    0.01s  cpu=    0.00s  mem=   20.8MB
+      goat    SOLVED    k=3         wall=    0.01s  cpu=    0.00s  mem=   20.8MB
+[  2/100] exact003.gr  (n=20, m=73)
+      kapoce  SOLVED    k=42        wall=    0.14s  cpu=    0.14s  mem=   20.8MB
+      goat    SOLVED    k=42        wall=    0.03s  cpu=    0.02s  mem=   20.8MB
+[  3/100] exact005.gr  (n=20, m=97)
+      kapoce  SOLVED    k=46        wall=    0.03s  cpu=    0.03s  mem=   20.8MB
+      goat    SOLVED    k=46        wall=    0.02s  cpu=    0.02s  mem=   20.8MB
+[  4/100] exact007.gr  (n=30, m=147)
+      kapoce  SOLVED    k=86        wall=    1.35s  cpu=    1.35s  mem=   20.8MB
+      goat    SOLVED    k=86        wall=    0.38s  cpu=    0.38s  mem=   20.8MB
+[  5/100] exact009.gr  (n=30, m=175)
+      kapoce  SOLVED    k=90        wall=    0.25s  cpu=    0.25s  mem=   20.8MB
+      goat    SOLVED    k=90        wall=    0.05s  cpu=    0.05s  mem=   20.8MB
+[  6/100] exact011.gr  (n=30, m=291)
+      kapoce  SOLVED    k=81        wall=    0.24s  cpu=    0.24s  mem=   20.8MB
+      goat    SOLVED    k=81        wall=    0.01s  cpu=    0.00s  mem=   20.8MB
+[  7/100] exact013.gr  (n=40, m=297)
+      kapoce  SOLVED    k=181       wall=   32.91s  cpu=   32.91s  mem=   20.8MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   20.8MB
+[  8/100] exact015.gr  (n=40, m=360)
+      kapoce  SOLVED    k=164       wall=    0.61s  cpu=    0.61s  mem=   20.8MB
+      goat    SOLVED    k=164       wall=    0.17s  cpu=    0.17s  mem=   20.8MB
+[  9/100] exact017.gr  (n=50, m=385)
+      kapoce  SOLVED    k=236       wall=   24.14s  cpu=   24.14s  mem=   20.8MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   20.8MB
+[ 10/100] exact019.gr  (n=50, m=489)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   20.8MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   20.8MB
+[ 11/100] exact079.gr  (n=159, m=433)
+      kapoce  SOLVED    k=48        wall=    0.18s  cpu=    0.18s  mem=   20.8MB
+      goat    SOLVED    k=48        wall=    0.21s  cpu=    0.20s  mem=   23.0MB
+[ 12/100] exact057.gr  (n=121, m=486)
+      kapoce  SOLVED    k=122       wall=    0.19s  cpu=    0.19s  mem=   20.8MB
+      goat    SOLVED    k=122       wall=    0.10s  cpu=    0.10s  mem=   20.8MB
+[ 13/100] exact097.gr  (n=184, m=468)
+      kapoce  SOLVED    k=95        wall=    0.24s  cpu=    0.24s  mem=   20.8MB
+      goat    SOLVED    k=95        wall=    0.28s  cpu=    0.28s  mem=   20.8MB
+[ 14/100] exact061.gr  (n=129, m=613)
+      kapoce  SOLVED    k=116       wall=    0.22s  cpu=    0.22s  mem=   20.8MB
+      goat    SOLVED    k=116       wall=    0.11s  cpu=    0.11s  mem=   21.1MB
+[ 15/100] exact023.gr  (n=60, m=676)
+      kapoce  SOLVED    k=281       wall=    0.74s  cpu=    0.74s  mem=   21.1MB
+      goat    SOLVED    k=281       wall=    0.32s  cpu=    0.32s  mem=   21.1MB
+[ 16/100] exact107.gr  (n=204, m=632)
+      kapoce  SOLVED    k=274       wall=    0.81s  cpu=    0.80s  mem=   21.1MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.02s  mem=  281.9MB
+[ 17/100] exact027.gr  (n=70, m=795)
+      kapoce  SOLVED    k=432       wall=    1.46s  cpu=    1.46s  mem=   21.1MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.1MB
+[ 18/100] exact021.gr  (n=50, m=872)
+      kapoce  SOLVED    k=322       wall=    0.09s  cpu=    0.09s  mem=   21.1MB
+      goat    SOLVED    k=322       wall=   11.86s  cpu=   11.86s  mem=   21.1MB
+[ 19/100] exact029.gr  (n=70, m=1011)
+      kapoce  SOLVED    k=509       wall=    0.28s  cpu=    0.28s  mem=   21.1MB
+      goat    SOLVED    k=509       wall=   10.02s  cpu=   10.02s  mem=   21.1MB
+[ 20/100] exact025.gr  (n=60, m=1053)
+      kapoce  SOLVED    k=439       wall=    0.03s  cpu=    0.03s  mem=   21.1MB
+      goat    SOLVED    k=439       wall=    1.57s  cpu=    1.57s  mem=   21.1MB
+[ 21/100] exact131.gr  (n=221, m=1091)
+      kapoce  SOLVED    k=386       wall=    1.06s  cpu=    1.06s  mem=   21.1MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  114.7MB
+[ 22/100] exact037.gr  (n=90, m=1330)
+      kapoce  SOLVED    k=703       wall=    6.67s  cpu=    6.67s  mem=   21.1MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   28.1MB
+[ 23/100] exact033.gr  (n=80, m=1348)
+      kapoce  SOLVED    k=672       wall=    0.33s  cpu=    0.33s  mem=   21.1MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   55.3MB
+[ 24/100] exact075.gr  (n=144, m=1191)
+      kapoce  SOLVED    k=132       wall=    0.03s  cpu=    0.03s  mem=   21.3MB
+      goat    SOLVED    k=132       wall=    0.15s  cpu=    0.15s  mem=   21.3MB
+[ 25/100] exact039.gr  (n=90, m=1456)
+      kapoce  SOLVED    k=665       wall=    0.29s  cpu=    0.29s  mem=   21.3MB
+      goat    SOLVED    k=665       wall=   14.05s  cpu=   14.04s  mem=   21.3MB
+[ 26/100] exact031.gr  (n=70, m=1596)
+      kapoce  SOLVED    k=285       wall=    0.02s  cpu=    0.02s  mem=   21.3MB
+      goat    SOLVED    k=285       wall=    0.03s  cpu=    0.02s  mem=   21.3MB
+[ 27/100] exact155.gr  (n=263, m=1295)
+      kapoce  SOLVED    k=63        wall=    0.38s  cpu=    0.38s  mem=   21.3MB
+      goat    SOLVED    k=63        wall=    0.88s  cpu=    0.88s  mem=   83.7MB
+[ 28/100] exact099.gr  (n=184, m=1367)
+      kapoce  SOLVED    k=650       wall=    7.73s  cpu=    7.73s  mem=   21.3MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   90.4MB
+[ 29/100] exact179.gr  (n=330, m=1370)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   23.8MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  181.1MB
+[ 30/100] exact043.gr  (n=100, m=1624)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   21.3MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   26.3MB
+[ 31/100] exact141.gr  (n=250, m=1450)
+      kapoce  SOLVED    k=697       wall=    6.04s  cpu=    6.03s  mem=   21.3MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.02s  mem=  168.7MB
+[ 32/100] exact185.gr  (n=347, m=1456)
+      kapoce  SOLVED    k=203       wall=    0.55s  cpu=    0.55s  mem=   21.3MB
+      goat    SOLVED    k=203       wall=    1.80s  cpu=    1.80s  mem=  116.3MB
+[ 33/100] exact035.gr  (n=80, m=1831)
+      kapoce  SOLVED    k=385       wall=    0.03s  cpu=    0.03s  mem=   21.3MB
+      goat    SOLVED    k=385       wall=    0.05s  cpu=    0.05s  mem=   21.6MB
+[ 34/100] exact089.gr  (n=171, m=1623)
+      kapoce  SOLVED    k=534       wall=    0.57s  cpu=    0.57s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   45.0MB
+[ 35/100] exact049.gr  (n=113, m=1896)
+      kapoce  SOLVED    k=854       wall=    0.57s  cpu=    0.57s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.6MB
+[ 36/100] exact045.gr  (n=100, m=1981)
+      kapoce  SOLVED    k=1085      wall=   52.66s  cpu=   52.66s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   35.7MB
+[ 37/100] exact115.gr  (n=211, m=1705)
+      kapoce  SOLVED    k=306       wall=    0.57s  cpu=    0.57s  mem=   21.6MB
+      goat    SOLVED    k=306       wall=    1.15s  cpu=    1.15s  mem=   41.0MB
+[ 38/100] exact119.gr  (n=213, m=1826)
+      kapoce  SOLVED    k=184       wall=    0.32s  cpu=    0.31s  mem=   21.6MB
+      goat    SOLVED    k=184       wall=    0.51s  cpu=    0.50s  mem=   51.2MB
+[ 39/100] exact173.gr  (n=313, m=1764)
+      kapoce  SOLVED    k=100       wall=    0.44s  cpu=    0.44s  mem=   21.6MB
+      goat    SOLVED    k=100       wall=    1.45s  cpu=    1.45s  mem=  133.3MB
+[ 40/100] exact059.gr  (n=121, m=2174)
+      kapoce  SOLVED    k=976       wall=    1.34s  cpu=    1.34s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.6MB
+[ 41/100] exact041.gr  (n=90, m=2319)
+      kapoce  SOLVED    k=184       wall=    0.03s  cpu=    0.03s  mem=   21.6MB
+      goat    SOLVED    k=184       wall=    0.05s  cpu=    0.04s  mem=   21.6MB
+[ 42/100] exact051.gr  (n=120, m=2251)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   31.9MB
+[ 43/100] exact161.gr  (n=279, m=2000)
+      kapoce  SOLVED    k=333       wall=    0.64s  cpu=    0.64s  mem=   21.6MB
+      goat    SOLVED    k=333       wall=    1.16s  cpu=    1.16s  mem=   35.8MB
+[ 44/100] exact123.gr  (n=215, m=2070)
+      kapoce  SOLVED    k=416       wall=    0.54s  cpu=    0.54s  mem=   21.6MB
+      goat    SOLVED    k=416       wall=    0.48s  cpu=    0.48s  mem=   21.6MB
+[ 45/100] exact063.gr  (n=129, m=2476)
+      kapoce  SOLVED    k=665       wall=    0.28s  cpu=    0.27s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   25.5MB
+[ 46/100] exact053.gr  (n=120, m=2588)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   38.2MB
+[ 47/100] exact067.gr  (n=139, m=2877)
+      kapoce  SOLVED    k=792       wall=    0.45s  cpu=    0.45s  mem=   21.6MB
+      goat    SOLVED    k=792       wall=    3.47s  cpu=    3.47s  mem=   24.2MB
+[ 48/100] exact069.gr  (n=140, m=2915)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   45.7MB
+[ 49/100] exact047.gr  (n=100, m=3274)
+      kapoce  SOLVED    k=749       wall=    0.05s  cpu=    0.04s  mem=   21.6MB
+      goat    SOLVED    k=749       wall=    0.69s  cpu=    0.69s  mem=   21.6MB
+[ 50/100] exact077.gr  (n=144, m=3089)
+      kapoce  SOLVED    k=78        wall=    0.19s  cpu=    0.19s  mem=   21.6MB
+      goat    SOLVED    k=78        wall=    0.15s  cpu=    0.15s  mem=   21.6MB
+[ 51/100] exact127.gr  (n=216, m=3070)
+      kapoce  SOLVED    k=130       wall=    0.56s  cpu=    0.55s  mem=   21.6MB
+      goat    SOLVED    k=130       wall=    0.50s  cpu=    0.50s  mem=   35.4MB
+[ 52/100] exact181.gr  (n=330, m=3253)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   25.4MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  192.2MB
+[ 53/100] exact055.gr  (n=120, m=3723)
+      kapoce  SOLVED    k=1410      wall=    1.04s  cpu=    1.03s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   21.6MB
+[ 54/100] exact135.gr  (n=232, m=3633)
+      kapoce  SOLVED    k=772       wall=    0.35s  cpu=    0.34s  mem=   21.6MB
+      goat    SOLVED    k=772       wall=   27.58s  cpu=   27.58s  mem=   78.2MB
+[ 55/100] exact157.gr  (n=263, m=3422)
+      kapoce  SOLVED    k=1117      wall=    2.08s  cpu=    2.08s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   64.7MB
+[ 56/100] exact081.gr  (n=159, m=3752)
+      kapoce  SOLVED    k=2042      wall=   19.01s  cpu=   19.00s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   49.2MB
+[ 57/100] exact175.gr  (n=313, m=3516)
+      kapoce  SOLVED    k=557       wall=    1.29s  cpu=    1.28s  mem=   21.6MB
+      goat    SOLVED    k=557       wall=    1.67s  cpu=    1.66s  mem=   60.4MB
+[ 58/100] exact143.gr  (n=250, m=3813)
+      kapoce  SOLVED    k=1475      wall=    2.91s  cpu=    2.91s  mem=   21.6MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   82.9MB
+[ 59/100] exact071.gr  (n=140, m=4298)
+      kapoce  SOLVED    k=2131      wall=   11.78s  cpu=   11.78s  mem=   21.7MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   78.4MB
+[ 60/100] exact083.gr  (n=160, m=4259)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.7MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   54.9MB
+[ 61/100] exact195.gr  (n=620, m=3992)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   42.3MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.02s  mem=  347.3MB
+[ 62/100] exact091.gr  (n=180, m=4602)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   21.7MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   68.7MB
+[ 63/100] exact073.gr  (n=140, m=5137)
+      kapoce  SOLVED    k=1612      wall=    0.11s  cpu=    0.10s  mem=   21.7MB
+      goat    SOLVED    k=1612      wall=    0.19s  cpu=    0.18s  mem=   21.9MB
+[ 64/100] exact137.gr  (n=232, m=5578)
+      kapoce  SOLVED    k=16        wall=    0.06s  cpu=    0.06s  mem=   21.9MB
+      goat    SOLVED    k=16        wall=    0.59s  cpu=    0.59s  mem=   22.0MB
+[ 65/100] exact085.gr  (n=160, m=5705)
+      kapoce  SOLVED    k=1047      wall=    0.11s  cpu=    0.11s  mem=   22.0MB
+      goat    SOLVED    k=1047      wall=    5.13s  cpu=    5.12s  mem=   22.0MB
+[ 66/100] exact183.gr  (n=330, m=5613)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   34.0MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   73.2MB
+[ 67/100] exact163.gr  (n=279, m=5825)
+      kapoce  SOLVED    k=1538      wall=    1.12s  cpu=    1.12s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  195.3MB
+[ 68/100] exact109.gr  (n=204, m=6212)
+      kapoce  SOLVED    k=2436      wall=    1.34s  cpu=    1.34s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   62.4MB
+[ 69/100] exact093.gr  (n=180, m=6502)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   61.3MB
+[ 70/100] exact101.gr  (n=200, m=6731)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   22.3MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   70.6MB
+[ 71/100] exact117.gr  (n=211, m=6633)
+      kapoce  SOLVED    k=2777      wall=    5.03s  cpu=    5.02s  mem=   45.8MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   56.2MB
+[ 72/100] exact121.gr  (n=213, m=6773)
+      kapoce  SOLVED    k=742       wall=    0.13s  cpu=    0.13s  mem=   22.2MB
+      goat    SOLVED    k=742       wall=    1.14s  cpu=    1.14s  mem=   22.2MB
+[ 73/100] exact145.gr  (n=250, m=6574)
+      kapoce  SOLVED    k=1761      wall=    0.37s  cpu=    0.37s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   53.5MB
+[ 74/100] exact125.gr  (n=215, m=6896)
+      kapoce  SOLVED    k=1413      wall=    0.24s  cpu=    0.24s  mem=   22.2MB
+      goat    SOLVED    k=1413      wall=   17.78s  cpu=   17.78s  mem=   26.0MB
+[ 75/100] exact103.gr  (n=200, m=7081)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   67.5MB
+[ 76/100] exact129.gr  (n=216, m=6964)
+      kapoce  SOLVED    k=2211      wall=    1.17s  cpu=    1.17s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   43.1MB
+[ 77/100] exact065.gr  (n=129, m=8112)
+      kapoce  SOLVED    k=128       wall=    0.06s  cpu=    0.06s  mem=   22.2MB
+      goat    SOLVED    k=128       wall=    0.12s  cpu=    0.12s  mem=   22.2MB
+[ 78/100] exact095.gr  (n=180, m=7945)
+      kapoce  SOLVED    k=358       wall=    0.10s  cpu=    0.09s  mem=   22.2MB
+      goat    SOLVED    k=358       wall=    0.30s  cpu=    0.30s  mem=   22.2MB
+[ 79/100] exact187.gr  (n=347, m=7500)
+      kapoce  SOLVED    k=3814      wall=    8.64s  cpu=    8.63s  mem=   57.2MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  202.7MB
+[ 80/100] exact087.gr  (n=160, m=9200)
+      kapoce  SOLVED    k=3243      wall=    0.94s  cpu=    0.93s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   46.6MB
+[ 81/100] exact147.gr  (n=250, m=11421)
+      kapoce  SOLVED    k=3975      wall=    0.76s  cpu=    0.76s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   48.3MB
+[ 82/100] exact105.gr  (n=200, m=12309)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  182.6MB
+[ 83/100] exact111.gr  (n=204, m=12271)
+      kapoce  SOLVED    k=2412      wall=    2.09s  cpu=    2.09s  mem=   22.2MB
+      goat    SOLVED    k=2412      wall=   15.63s  cpu=   15.63s  mem=   30.1MB
+[ 84/100] exact167.gr  (n=300, m=14191)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   22.4MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  111.4MB
+[ 85/100] exact177.gr  (n=313, m=14634)
+      kapoce  SOLVED    k=4089      wall=    1.73s  cpu=    1.72s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  136.0MB
+[ 86/100] exact169.gr  (n=300, m=15456)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   49.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  121.8MB
+[ 87/100] exact139.gr  (n=232, m=17300)
+      kapoce  SOLVED    k=5514      wall=    1.33s  cpu=    1.32s  mem=   22.2MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  112.0MB
+[ 88/100] exact133.gr  (n=221, m=18291)
+      kapoce  SOLVED    k=4836      wall=    2.61s  cpu=    2.61s  mem=   22.9MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  139.3MB
+[ 89/100] exact113.gr  (n=204, m=19608)
+      kapoce  SOLVED    k=999       wall=    0.21s  cpu=    0.20s  mem=   23.1MB
+      goat    SOLVED    k=999       wall=    0.51s  cpu=    0.50s  mem=   24.5MB
+[ 90/100] exact159.gr  (n=263, m=20837)
+      kapoce  SOLVED    k=1483      wall=    0.53s  cpu=    0.53s  mem=   24.5MB
+      goat    SOLVED    k=1483      wall=    1.08s  cpu=    1.08s  mem=   25.0MB
+[ 91/100] exact149.gr  (n=250, m=22395)
+      kapoce  SOLVED    k=5807      wall=    0.51s  cpu=    0.50s  mem=   25.0MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=  139.5MB
+[ 92/100] exact165.gr  (n=279, m=24777)
+      kapoce  SOLVED    k=6094      wall=    1.05s  cpu=    1.05s  mem=   25.0MB
+      goat    TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   75.9MB
+[ 93/100] exact171.gr  (n=300, m=25919)
+      kapoce  SOLVED    k=2901      wall=    0.48s  cpu=    0.47s  mem=   25.0MB
+      goat    SOLVED    k=2901      wall=    1.50s  cpu=    1.50s  mem=   46.1MB
+[ 94/100] exact151.gr  (n=250, m=29867)
+      kapoce  SOLVED    k=1258      wall=    0.27s  cpu=    0.27s  mem=   26.0MB
+      goat    SOLVED    k=1258      wall=    0.94s  cpu=    0.94s  mem=   26.0MB
+[ 95/100] exact153.gr  (n=250, m=31119)
+      kapoce  SOLVED    k=6         wall=    0.20s  cpu=    0.19s  mem=   26.0MB
+      goat    SOLVED    k=6         wall=    0.78s  cpu=    0.78s  mem=   26.0MB
+[ 96/100] exact191.gr  (n=400, m=31201)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   40.3MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  191.1MB
+[ 97/100] exact189.gr  (n=347, m=31752)
+      kapoce  SOLVED    k=8563      wall=    5.61s  cpu=    5.61s  mem=   26.0MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.02s  mem=  310.0MB
+[ 98/100] exact197.gr  (n=620, m=35188)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.00s  mem=   49.9MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  224.5MB
+[ 99/100] exact193.gr  (n=400, m=42153)
+      kapoce  TIMEOUT   k=-         wall=   60.01s  cpu=   60.01s  mem=   51.4MB
+      goat    TIMEOUT   k=-         wall=   60.02s  cpu=   60.01s  mem=  212.3MB
+[100/100] exact199.gr  (n=620, m=163863)
+      kapoce  SOLVED    k=27073     wall=    5.82s  cpu=    5.82s  mem=   26.8MB
+      goat    TIMEOUT   k=-         wall=   60.04s  cpu=   60.03s  mem=  513.0MB
+
+====================================================================================================
+HASIL PER INSTANCE - EXACT TRACK (timeout 60 s)
+====================================================================================================
+instance       n       m  kapoce status  kapoce k  kapoce t(s)  goat status  goat k  goat t(s)  cek optimal
+-----------  ---  ------  -------------  --------  -----------  -----------  ------  ---------  -----------
+exact001.gr   10      11         SOLVED         3         0.01       SOLVED       3       0.01         sama
+exact003.gr   20      73         SOLVED        42         0.14       SOLVED      42       0.03         sama
+exact005.gr   20      97         SOLVED        46         0.03       SOLVED      46       0.02         sama
+exact007.gr   30     147         SOLVED        86         1.35       SOLVED      86       0.38         sama
+exact009.gr   30     175         SOLVED        90         0.25       SOLVED      90       0.05         sama
+exact011.gr   30     291         SOLVED        81         0.24       SOLVED      81       0.01         sama
+exact013.gr   40     297         SOLVED       181        32.91      TIMEOUT       -      60.01            -
+exact015.gr   40     360         SOLVED       164         0.61       SOLVED     164       0.17         sama
+exact017.gr   50     385         SOLVED       236        24.14      TIMEOUT       -      60.01            -
+exact019.gr   50     489        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact079.gr  159     433         SOLVED        48         0.18       SOLVED      48       0.20         sama
+exact057.gr  121     486         SOLVED       122         0.20       SOLVED     122       0.10         sama
+exact097.gr  184     468         SOLVED        95         0.24       SOLVED      95       0.28         sama
+exact061.gr  129     613         SOLVED       116         0.22       SOLVED     116       0.11         sama
+exact023.gr   60     676         SOLVED       281         0.74       SOLVED     281       0.32         sama
+exact107.gr  204     632         SOLVED       274         0.81      TIMEOUT       -      60.02            -
+exact027.gr   70     795         SOLVED       432         1.46      TIMEOUT       -      60.01            -
+exact021.gr   50     872         SOLVED       322         0.09       SOLVED     322      11.86         sama
+exact029.gr   70    1011         SOLVED       509         0.28       SOLVED     509      10.02         sama
+exact025.gr   60    1053         SOLVED       439         0.03       SOLVED     439       1.57         sama
+exact131.gr  221    1091         SOLVED       386         1.06      TIMEOUT       -      60.01            -
+exact037.gr   90    1330         SOLVED       703         6.67      TIMEOUT       -      60.01            -
+exact033.gr   80    1348         SOLVED       672         0.34      TIMEOUT       -      60.01            -
+exact075.gr  144    1191         SOLVED       132         0.03       SOLVED     132       0.15         sama
+exact039.gr   90    1456         SOLVED       665         0.29       SOLVED     665      14.05         sama
+exact031.gr   70    1596         SOLVED       285         0.02       SOLVED     285       0.03         sama
+exact155.gr  263    1295         SOLVED        63         0.38       SOLVED      63       0.88         sama
+exact099.gr  184    1367         SOLVED       650         7.73      TIMEOUT       -      60.01            -
+exact179.gr  330    1370        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact043.gr  100    1624        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact141.gr  250    1450         SOLVED       697         6.04      TIMEOUT       -      60.02            -
+exact185.gr  347    1456         SOLVED       203         0.56       SOLVED     203       1.80         sama
+exact035.gr   80    1831         SOLVED       385         0.03       SOLVED     385       0.05         sama
+exact089.gr  171    1623         SOLVED       534         0.57      TIMEOUT       -      60.01            -
+exact049.gr  113    1896         SOLVED       854         0.57      TIMEOUT       -      60.01            -
+exact045.gr  100    1981         SOLVED      1085        52.66      TIMEOUT       -      60.01            -
+exact115.gr  211    1705         SOLVED       306         0.57       SOLVED     306       1.16         sama
+exact119.gr  213    1826         SOLVED       184         0.32       SOLVED     184       0.51         sama
+exact173.gr  313    1764         SOLVED       100         0.44       SOLVED     100       1.45         sama
+exact059.gr  121    2174         SOLVED       976         1.34      TIMEOUT       -      60.01            -
+exact041.gr   90    2319         SOLVED       184         0.03       SOLVED     184       0.05         sama
+exact051.gr  120    2251        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact161.gr  279    2000         SOLVED       333         0.64       SOLVED     333       1.16         sama
+exact123.gr  215    2070         SOLVED       416         0.54       SOLVED     416       0.48         sama
+exact063.gr  129    2476         SOLVED       665         0.28      TIMEOUT       -      60.01            -
+exact053.gr  120    2588        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact067.gr  139    2877         SOLVED       792         0.45       SOLVED     792       3.47         sama
+exact069.gr  140    2915        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact047.gr  100    3274         SOLVED       749         0.05       SOLVED     749       0.69         sama
+exact077.gr  144    3089         SOLVED        78         0.19       SOLVED      78       0.15         sama
+exact127.gr  216    3070         SOLVED       130         0.56       SOLVED     130       0.50         sama
+exact181.gr  330    3253        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact055.gr  120    3723         SOLVED      1410         1.04      TIMEOUT       -      60.01            -
+exact135.gr  232    3633         SOLVED       772         0.35       SOLVED     772      27.58         sama
+exact157.gr  263    3422         SOLVED      1117         2.08      TIMEOUT       -      60.01            -
+exact081.gr  159    3752         SOLVED      2042        19.01      TIMEOUT       -      60.01            -
+exact175.gr  313    3516         SOLVED       557         1.28       SOLVED     557       1.67         sama
+exact143.gr  250    3813         SOLVED      1475         2.92      TIMEOUT       -      60.01            -
+exact071.gr  140    4298         SOLVED      2131        11.78      TIMEOUT       -      60.01            -
+exact083.gr  160    4259        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact195.gr  620    3992        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact091.gr  180    4602        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact073.gr  140    5137         SOLVED      1612         0.11       SOLVED    1612       0.18         sama
+exact137.gr  232    5578         SOLVED        16         0.06       SOLVED      16       0.59         sama
+exact085.gr  160    5705         SOLVED      1047         0.11       SOLVED    1047       5.13         sama
+exact183.gr  330    5613        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact163.gr  279    5825         SOLVED      1538         1.12      TIMEOUT       -      60.02            -
+exact109.gr  204    6212         SOLVED      2436         1.34      TIMEOUT       -      60.01            -
+exact093.gr  180    6502        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact101.gr  200    6731        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact117.gr  211    6633         SOLVED      2777         5.03      TIMEOUT       -      60.01            -
+exact121.gr  213    6773         SOLVED       742         0.13       SOLVED     742       1.14         sama
+exact145.gr  250    6574         SOLVED      1761         0.37      TIMEOUT       -      60.01            -
+exact125.gr  215    6896         SOLVED      1413         0.24       SOLVED    1413      17.78         sama
+exact103.gr  200    7081        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact129.gr  216    6964         SOLVED      2211         1.17      TIMEOUT       -      60.01            -
+exact065.gr  129    8112         SOLVED       128         0.06       SOLVED     128       0.12         sama
+exact095.gr  180    7945         SOLVED       358         0.10       SOLVED     358       0.30         sama
+exact187.gr  347    7500         SOLVED      3814         8.64      TIMEOUT       -      60.02            -
+exact087.gr  160    9200         SOLVED      3243         0.94      TIMEOUT       -      60.01            -
+exact147.gr  250   11421         SOLVED      3975         0.77      TIMEOUT       -      60.01            -
+exact105.gr  200   12309        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact111.gr  204   12271         SOLVED      2412         2.09       SOLVED    2412      15.63         sama
+exact167.gr  300   14191        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact177.gr  313   14634         SOLVED      4089         1.73      TIMEOUT       -      60.01            -
+exact169.gr  300   15456        TIMEOUT         -        60.01      TIMEOUT       -      60.01            -
+exact139.gr  232   17300         SOLVED      5514         1.32      TIMEOUT       -      60.02            -
+exact133.gr  221   18291         SOLVED      4836         2.61      TIMEOUT       -      60.01            -
+exact113.gr  204   19608         SOLVED       999         0.21       SOLVED     999       0.51         sama
+exact159.gr  263   20837         SOLVED      1483         0.53       SOLVED    1483       1.08         sama
+exact149.gr  250   22395         SOLVED      5807         0.51      TIMEOUT       -      60.01            -
+exact165.gr  279   24777         SOLVED      6094         1.05      TIMEOUT       -      60.01            -
+exact171.gr  300   25919         SOLVED      2901         0.47       SOLVED    2901       1.50         sama
+exact151.gr  250   29867         SOLVED      1258         0.27       SOLVED    1258       0.94         sama
+exact153.gr  250   31119         SOLVED         6         0.20       SOLVED       6       0.78         sama
+exact191.gr  400   31201        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact189.gr  347   31752         SOLVED      8563         5.61      TIMEOUT       -      60.02            -
+exact197.gr  620   35188        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact193.gr  400   42153        TIMEOUT         -        60.01      TIMEOUT       -      60.02            -
+exact199.gr  620  163863         SOLVED     27073         5.83      TIMEOUT       -      60.04            -
+
+====================================================================================================
+PERINGKAT (kriteria PACE: jumlah solved, seri -> total waktu)
+====================================================================================================
+rank  solver  solved  total waktu solved (s)  waktu + penalti timeout (s)  timeout  invalid  crash  tidak optimal  mem max (MB)
+----  ------  ------  ----------------------  ---------------------------  -------  -------  -----  -------------  ------------
+   1  kapoce  80/100                  227.33                      1427.33       20        0      0              0            57
+   2  goat    46/100                  126.65                      3366.65       54        0      0              0           513
+
+Catatan: 'tidak optimal' dinilai relatif terhadap solusi terbaik di antara solver yang dijalankan.
+Catatan: waktu = wall-clock; 'waktu + penalti' menghitung tiap instance gagal sebagai 60 s.
+
+Ringkasan disimpan: /home/dika/Tugas/DAL/hasil/exact/summary_exact_20261228_063910.txt
+CSV mentah        : /home/dika/Tugas/DAL/hasil/exact/results_exact_20261228_063910.csv
