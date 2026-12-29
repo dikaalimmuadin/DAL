@@ -1,12 +1,23 @@
-# repo lain yang punya git sendiri, cukup disebut di README
-kapoce/
-goat/
-benchmark-pace-2021/
-
-# data besar dan sementara
-instances/
-hasil-arsip-*/
-hasil/*/solutions/
+# file build dan binary (bisa dibuat ulang dengan make/cmake)
+build/
+build_*/
+exe/
+exe_*/
+*.o
+*.a
 __pycache__/
+
+# instance besar (bisa diunduh ulang dengan download_instances.sh)
+kapoce/instances/exact/
+kapoce/instances/heur/
+kapoce/instances/*.tar.gz
+
+# hasil mentah yang banyak file
+hasil/*/solutions/
 *.err
 *.out
+
+# arsip dan file sementara
+hasil-arsip-*/
+hasil-sisa-*/
+*.zip

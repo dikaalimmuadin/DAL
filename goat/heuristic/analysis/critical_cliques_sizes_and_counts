@@ -1,0 +1,780 @@
+instances/public/exact001.gr
+1 6
+2 2
+
+-----
+
+instances/public/exact003.gr
+1 20
+
+-----
+
+instances/public/exact005.gr
+1 20
+
+-----
+
+instances/public/exact007.gr
+1 30
+
+-----
+
+instances/public/exact009.gr
+1 30
+
+-----
+
+instances/public/exact011.gr
+1 26
+2 2
+
+-----
+
+instances/public/exact013.gr
+1 40
+
+-----
+
+instances/public/exact015.gr
+1 40
+
+-----
+
+instances/public/exact017.gr
+1 50
+
+-----
+
+instances/public/exact019.gr
+1 50
+
+-----
+
+instances/public/exact021.gr
+1 50
+
+-----
+
+instances/public/exact023.gr
+1 60
+
+-----
+
+instances/public/exact025.gr
+1 60
+
+-----
+
+instances/public/exact027.gr
+1 70
+
+-----
+
+instances/public/exact029.gr
+1 70
+
+-----
+
+instances/public/exact031.gr
+1 62
+2 4
+
+-----
+
+instances/public/exact033.gr
+1 80
+
+-----
+
+instances/public/exact035.gr
+1 77
+3 1
+
+-----
+
+instances/public/exact037.gr
+1 90
+
+-----
+
+instances/public/exact039.gr
+1 90
+
+-----
+
+instances/public/exact041.gr
+1 68
+2 3
+3 1
+13 1
+
+-----
+
+instances/public/exact043.gr
+1 100
+
+-----
+
+instances/public/exact045.gr
+1 100
+
+-----
+
+instances/public/exact047.gr
+1 93
+2 1
+5 1
+
+-----
+
+instances/public/exact049.gr
+1 90
+2 8
+3 1
+4 1
+
+-----
+
+instances/public/exact051.gr
+1 120
+
+-----
+
+instances/public/exact053.gr
+1 120
+
+-----
+
+instances/public/exact055.gr
+1 120
+
+-----
+
+instances/public/exact057.gr
+1 60
+2 11
+3 4
+4 3
+5 3
+
+-----
+
+instances/public/exact059.gr
+1 105
+2 5
+3 2
+
+-----
+
+instances/public/exact061.gr
+1 59
+2 16
+3 5
+4 2
+6 1
+9 1
+
+-----
+
+instances/public/exact063.gr
+1 91
+2 6
+3 2
+4 1
+8 2
+
+-----
+
+instances/public/exact065.gr
+1 37
+2 1
+3 3
+30 1
+51 1
+
+-----
+
+instances/public/exact067.gr
+1 105
+2 6
+3 3
+4 2
+5 1
+
+-----
+
+instances/public/exact069.gr
+1 140
+
+-----
+
+instances/public/exact071.gr
+1 140
+
+-----
+
+instances/public/exact073.gr
+1 138
+2 1
+
+-----
+
+instances/public/exact075.gr
+1 40
+2 17
+3 7
+4 1
+5 1
+6 1
+7 2
+8 1
+12 1
+
+-----
+
+instances/public/exact077.gr
+1 31
+2 4
+3 3
+4 2
+5 4
+7 1
+8 1
+9 1
+44 1
+
+-----
+
+instances/public/exact079.gr
+1 64
+2 10
+3 3
+4 4
+5 2
+6 2
+8 2
+12 1
+
+-----
+
+instances/public/exact081.gr
+1 89
+2 8
+3 7
+4 2
+6 1
+7 1
+12 1
+
+-----
+
+instances/public/exact083.gr
+1 160
+
+-----
+
+instances/public/exact085.gr
+1 146
+2 1
+12 1
+
+-----
+
+instances/public/exact087.gr
+1 160
+
+-----
+
+instances/public/exact089.gr
+1 128
+2 11
+3 7
+
+-----
+
+instances/public/exact091.gr
+1 180
+
+-----
+
+instances/public/exact093.gr
+1 180
+
+-----
+
+instances/public/exact095.gr
+1 104
+2 8
+3 2
+6 1
+8 1
+13 1
+27 1
+
+-----
+
+instances/public/exact097.gr
+1 93
+2 18
+3 5
+4 1
+5 3
+7 3
+
+-----
+
+instances/public/exact099.gr
+1 150
+2 8
+3 3
+4 1
+5 1
+
+-----
+
+instances/public/exact101.gr
+1 200
+
+-----
+
+instances/public/exact103.gr
+1 200
+
+-----
+
+instances/public/exact105.gr
+1 200
+
+-----
+
+instances/public/exact107.gr
+1 148
+2 15
+3 2
+4 2
+5 1
+7 1
+
+-----
+
+instances/public/exact109.gr
+1 167
+2 9
+3 1
+4 1
+12 1
+
+-----
+
+instances/public/exact111.gr
+1 175
+2 7
+3 1
+4 1
+8 1
+
+-----
+
+instances/public/exact113.gr
+1 146
+2 9
+3 6
+9 1
+13 1
+
+-----
+
+instances/public/exact115.gr
+1 103
+2 27
+3 5
+4 3
+5 3
+6 2
+
+-----
+
+instances/public/exact117.gr
+1 179
+2 10
+3 4
+
+-----
+
+instances/public/exact119.gr
+1 110
+2 19
+3 4
+4 2
+5 2
+7 1
+9 1
+19 1
+
+-----
+
+instances/public/exact121.gr
+1 122
+2 9
+3 6
+4 2
+6 1
+9 1
+12 1
+20 1
+
+-----
+
+instances/public/exact123.gr
+1 137
+2 21
+3 3
+5 1
+6 1
+8 2
+
+-----
+
+instances/public/exact125.gr
+1 164
+2 9
+3 1
+30 1
+
+-----
+
+instances/public/exact127.gr
+1 77
+2 13
+3 6
+4 1
+6 2
+9 1
+13 1
+18 1
+39 1
+
+-----
+
+instances/public/exact129.gr
+1 166
+2 9
+3 4
+4 2
+5 1
+7 1
+
+-----
+
+instances/public/exact131.gr
+1 135
+2 19
+3 7
+4 4
+5 1
+6 1
+
+-----
+
+instances/public/exact133.gr
+1 211
+2 5
+
+-----
+
+instances/public/exact135.gr
+1 91
+2 22
+3 11
+4 7
+5 1
+7 2
+8 1
+9 1
+
+-----
+
+instances/public/exact137.gr
+1 13
+2 9
+3 6
+4 2
+5 1
+7 4
+8 1
+9 1
+28 1
+97 1
+
+-----
+
+instances/public/exact139.gr
+1 160
+2 17
+3 9
+5 1
+6 1
+
+-----
+
+instances/public/exact141.gr
+1 220
+2 11
+3 1
+5 1
+
+-----
+
+instances/public/exact143.gr
+1 213
+2 11
+3 1
+5 1
+7 1
+
+-----
+
+instances/public/exact145.gr
+1 222
+2 11
+3 2
+
+-----
+
+instances/public/exact147.gr
+1 240
+2 5
+
+-----
+
+instances/public/exact149.gr
+1 239
+2 1
+3 1
+6 1
+
+-----
+
+instances/public/exact151.gr
+1 114
+2 14
+3 3
+4 1
+6 1
+9 1
+13 1
+17 1
+50 1
+
+-----
+
+instances/public/exact153.gr
+1 2
+2 1
+4 1
+242 1
+
+-----
+
+instances/public/exact155.gr
+1 95
+2 26
+3 3
+4 5
+5 2
+6 1
+7 1
+9 2
+12 1
+14 1
+20 1
+
+-----
+
+instances/public/exact157.gr
+1 178
+2 8
+3 4
+4 3
+5 1
+6 1
+7 2
+8 1
+12 1
+
+-----
+
+instances/public/exact159.gr
+1 163
+2 19
+3 2
+5 2
+6 1
+7 1
+11 3
+
+-----
+
+instances/public/exact161.gr
+1 143
+2 22
+3 6
+4 4
+6 4
+7 1
+8 1
+9 1
+10 1
+
+-----
+
+instances/public/exact163.gr
+1 172
+2 13
+3 5
+4 2
+5 1
+7 1
+11 1
+35 1
+
+-----
+
+instances/public/exact165.gr
+1 255
+2 9
+3 2
+
+-----
+
+instances/public/exact167.gr
+1 300
+
+-----
+
+instances/public/exact169.gr
+1 300
+
+-----
+
+instances/public/exact171.gr
+1 290
+2 2
+6 1
+
+-----
+
+instances/public/exact173.gr
+1 116
+2 19
+3 8
+4 8
+5 2
+6 4
+7 2
+9 1
+11 1
+17 1
+18 1
+
+-----
+
+instances/public/exact175.gr
+1 146
+2 22
+3 8
+4 1
+5 2
+7 1
+13 1
+15 1
+50 1
+
+-----
+
+instances/public/exact177.gr
+1 262
+2 13
+3 4
+6 1
+7 1
+
+-----
+
+instances/public/exact179.gr
+1 306
+2 10
+4 1
+
+-----
+
+instances/public/exact181.gr
+1 312
+2 4
+3 2
+4 1
+
+-----
+
+instances/public/exact183.gr
+1 314
+2 8
+
+-----
+
+instances/public/exact185.gr
+1 138
+2 27
+3 14
+4 7
+5 3
+6 4
+7 2
+10 1
+22 1
+
+-----
+
+instances/public/exact187.gr
+1 276
+2 11
+3 6
+4 1
+5 1
+22 1
+
+-----
+
+instances/public/exact189.gr
+1 324
+2 7
+3 3
+
+-----
+
+instances/public/exact191.gr
+1 400
+
+-----
+
+instances/public/exact193.gr
+1 400
+
+-----
+
+instances/public/exact195.gr
+1 612
+2 4
+
+-----
+
+instances/public/exact197.gr
+1 620
+
+-----
+
+instances/public/exact199.gr
+1 601
+2 4
+3 1
+4 2

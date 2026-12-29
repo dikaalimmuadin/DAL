@@ -1,0 +1,10 @@
+{
+    "TMP_FOLDER": ".speedtest",
+    "MAX_RUNNING_TIME": 240,
+    "MAX_TOTAL_TIME": 300,
+    "STARTING_SIZE": 5,
+    "SEED": 42,
+    "STEP": 1,
+    "PROCESSORS": 2,
+    "SOLVERS": ["./exe_exact/main", "./exe_exact/main_exact"]
+}

@@ -1,0 +1,500 @@
+ok
+input_instance: instances/public/exact001.gr
+n: 10
+edges: 45
+sol_cnt: 3
+ok
+input_instance: instances/public/exact003.gr
+n: 20
+edges: 190
+sol_cnt: 52
+ok
+input_instance: instances/public/exact005.gr
+n: 20
+edges: 190
+sol_cnt: 52
+ok
+input_instance: instances/public/exact007.gr
+n: 30
+edges: 435
+sol_cnt: 90
+ok
+input_instance: instances/public/exact009.gr
+n: 30
+edges: 435
+sol_cnt: 96
+ok
+input_instance: instances/public/exact011.gr
+n: 30
+edges: 435
+sol_cnt: 81
+ok
+input_instance: instances/public/exact013.gr
+n: 40
+edges: 780
+sol_cnt: 187
+ok
+input_instance: instances/public/exact015.gr
+n: 40
+edges: 780
+sol_cnt: 170
+ok
+input_instance: instances/public/exact017.gr
+n: 50
+edges: 1225
+sol_cnt: 255
+ok
+input_instance: instances/public/exact019.gr
+n: 50
+edges: 1225
+sol_cnt: 339
+ok
+input_instance: instances/public/exact021.gr
+n: 50
+edges: 1225
+sol_cnt: 339
+ok
+input_instance: instances/public/exact023.gr
+n: 60
+edges: 1770
+sol_cnt: 283
+ok
+input_instance: instances/public/exact025.gr
+n: 60
+edges: 1770
+sol_cnt: 456
+ok
+input_instance: instances/public/exact027.gr
+n: 70
+edges: 2415
+sol_cnt: 437
+ok
+input_instance: instances/public/exact029.gr
+n: 70
+edges: 2415
+sol_cnt: 516
+ok
+input_instance: instances/public/exact031.gr
+n: 70
+edges: 2415
+sol_cnt: 285
+ok
+input_instance: instances/public/exact033.gr
+n: 80
+edges: 3160
+sol_cnt: 720
+ok
+input_instance: instances/public/exact035.gr
+n: 80
+edges: 3160
+sol_cnt: 388
+ok
+input_instance: instances/public/exact037.gr
+n: 90
+edges: 4005
+sol_cnt: 738
+ok
+input_instance: instances/public/exact039.gr
+n: 90
+edges: 4005
+sol_cnt: 692
+ok
+input_instance: instances/public/exact041.gr
+n: 90
+edges: 4005
+sol_cnt: 184
+ok
+input_instance: instances/public/exact043.gr
+n: 100
+edges: 4950
+sol_cnt: 1011
+ok
+input_instance: instances/public/exact045.gr
+n: 100
+edges: 4950
+sol_cnt: 1109
+ok
+input_instance: instances/public/exact047.gr
+n: 100
+edges: 4950
+sol_cnt: 756
+ok
+input_instance: instances/public/exact049.gr
+n: 113
+edges: 6328
+sol_cnt: 860
+ok
+input_instance: instances/public/exact051.gr
+n: 120
+edges: 7140
+sol_cnt: 1701
+ok
+input_instance: instances/public/exact053.gr
+n: 120
+edges: 7140
+sol_cnt: 1557
+ok
+input_instance: instances/public/exact055.gr
+n: 120
+edges: 7140
+sol_cnt: 1466
+ok
+input_instance: instances/public/exact057.gr
+n: 121
+edges: 7260
+sol_cnt: 124
+ok
+input_instance: instances/public/exact059.gr
+n: 121
+edges: 7260
+sol_cnt: 979
+ok
+input_instance: instances/public/exact061.gr
+n: 129
+edges: 8256
+sol_cnt: 116
+ok
+input_instance: instances/public/exact063.gr
+n: 129
+edges: 8256
+sol_cnt: 684
+ok
+input_instance: instances/public/exact065.gr
+n: 129
+edges: 8256
+sol_cnt: 128
+ok
+input_instance: instances/public/exact067.gr
+n: 139
+edges: 9591
+sol_cnt: 827
+ok
+input_instance: instances/public/exact069.gr
+n: 140
+edges: 9730
+sol_cnt: 2309
+ok
+input_instance: instances/public/exact071.gr
+n: 140
+edges: 9730
+sol_cnt: 2164
+ok
+input_instance: instances/public/exact073.gr
+n: 140
+edges: 9730
+sol_cnt: 1680
+ok
+input_instance: instances/public/exact075.gr
+n: 144
+edges: 10296
+sol_cnt: 132
+ok
+input_instance: instances/public/exact077.gr
+n: 144
+edges: 10296
+sol_cnt: 78
+ok
+input_instance: instances/public/exact079.gr
+n: 159
+edges: 12561
+sol_cnt: 48
+ok
+input_instance: instances/public/exact081.gr
+n: 159
+edges: 12561
+sol_cnt: 2282
+ok
+input_instance: instances/public/exact083.gr
+n: 160
+edges: 12720
+sol_cnt: 3119
+ok
+input_instance: instances/public/exact085.gr
+n: 160
+edges: 12720
+sol_cnt: 1050
+ok
+input_instance: instances/public/exact087.gr
+n: 160
+edges: 12720
+sol_cnt: 3763
+ok
+input_instance: instances/public/exact089.gr
+n: 171
+edges: 14535
+sol_cnt: 539
+ok
+input_instance: instances/public/exact091.gr
+n: 180
+edges: 16110
+sol_cnt: 3389
+ok
+input_instance: instances/public/exact093.gr
+n: 180
+edges: 16110
+sol_cnt: 4116
+ok
+input_instance: instances/public/exact095.gr
+n: 180
+edges: 16110
+sol_cnt: 358
+ok
+input_instance: instances/public/exact097.gr
+n: 184
+edges: 16836
+sol_cnt: 95
+ok
+input_instance: instances/public/exact099.gr
+n: 184
+edges: 16836
+sol_cnt: 662
+ok
+input_instance: instances/public/exact101.gr
+n: 200
+edges: 19900
+sol_cnt: 4576
+ok
+input_instance: instances/public/exact103.gr
+n: 200
+edges: 19900
+sol_cnt: 4841
+ok
+input_instance: instances/public/exact105.gr
+n: 200
+edges: 19900
+sol_cnt: 5610
+ok
+input_instance: instances/public/exact107.gr
+n: 204
+edges: 20706
+sol_cnt: 283
+ok
+input_instance: instances/public/exact109.gr
+n: 204
+edges: 20706
+sol_cnt: 2513
+ok
+input_instance: instances/public/exact111.gr
+n: 204
+edges: 20706
+sol_cnt: 2413
+ok
+input_instance: instances/public/exact113.gr
+n: 204
+edges: 20706
+sol_cnt: 999
+ok
+input_instance: instances/public/exact115.gr
+n: 211
+edges: 22155
+sol_cnt: 318
+ok
+input_instance: instances/public/exact117.gr
+n: 211
+edges: 22155
+sol_cnt: 2858
+ok
+input_instance: instances/public/exact119.gr
+n: 213
+edges: 22578
+sol_cnt: 184
+ok
+input_instance: instances/public/exact121.gr
+n: 213
+edges: 22578
+sol_cnt: 850
+ok
+input_instance: instances/public/exact123.gr
+n: 215
+edges: 23005
+sol_cnt: 416
+ok
+input_instance: instances/public/exact125.gr
+n: 215
+edges: 23005
+sol_cnt: 1427
+ok
+input_instance: instances/public/exact127.gr
+n: 216
+edges: 23220
+sol_cnt: 130
+ok
+input_instance: instances/public/exact129.gr
+n: 216
+edges: 23220
+sol_cnt: 2355
+ok
+input_instance: instances/public/exact131.gr
+n: 221
+edges: 24310
+sol_cnt: 393
+ok
+input_instance: instances/public/exact133.gr
+n: 221
+edges: 24310
+sol_cnt: 4860
+ok
+input_instance: instances/public/exact135.gr
+n: 232
+edges: 26796
+sol_cnt: 772
+ok
+input_instance: instances/public/exact137.gr
+n: 232
+edges: 26796
+sol_cnt: 16
+ok
+input_instance: instances/public/exact139.gr
+n: 232
+edges: 26796
+sol_cnt: 5526
+ok
+input_instance: instances/public/exact141.gr
+n: 250
+edges: 31125
+sol_cnt: 704
+ok
+input_instance: instances/public/exact143.gr
+n: 250
+edges: 31125
+sol_cnt: 1639
+ok
+input_instance: instances/public/exact145.gr
+n: 250
+edges: 31125
+sol_cnt: 1782
+ok
+input_instance: instances/public/exact147.gr
+n: 250
+edges: 31125
+sol_cnt: 4098
+ok
+input_instance: instances/public/exact149.gr
+n: 250
+edges: 31125
+sol_cnt: 6086
+ok
+input_instance: instances/public/exact151.gr
+n: 250
+edges: 31125
+sol_cnt: 1258
+ok
+input_instance: instances/public/exact153.gr
+n: 250
+edges: 31125
+sol_cnt: 6
+ok
+input_instance: instances/public/exact155.gr
+n: 263
+edges: 34453
+sol_cnt: 66
+ok
+input_instance: instances/public/exact157.gr
+n: 263
+edges: 34453
+sol_cnt: 1223
+ok
+input_instance: instances/public/exact159.gr
+n: 263
+edges: 34453
+sol_cnt: 1483
+ok
+input_instance: instances/public/exact161.gr
+n: 279
+edges: 38781
+sol_cnt: 341
+ok
+input_instance: instances/public/exact163.gr
+n: 279
+edges: 38781
+sol_cnt: 1544
+ok
+input_instance: instances/public/exact165.gr
+n: 279
+edges: 38781
+sol_cnt: 6131
+ok
+input_instance: instances/public/exact167.gr
+n: 300
+edges: 44850
+sol_cnt: 10375
+ok
+input_instance: instances/public/exact169.gr
+n: 300
+edges: 44850
+sol_cnt: 10542
+ok
+input_instance: instances/public/exact171.gr
+n: 300
+edges: 44850
+sol_cnt: 2901
+ok
+input_instance: instances/public/exact173.gr
+n: 313
+edges: 48828
+sol_cnt: 100
+ok
+input_instance: instances/public/exact175.gr
+n: 313
+edges: 48828
+sol_cnt: 566
+ok
+input_instance: instances/public/exact177.gr
+n: 313
+edges: 48828
+sol_cnt: 4271
+ok
+input_instance: instances/public/exact179.gr
+n: 330
+edges: 54285
+sol_cnt: 683
+ok
+input_instance: instances/public/exact181.gr
+n: 330
+edges: 54285
+sol_cnt: 1692
+ok
+input_instance: instances/public/exact183.gr
+n: 330
+edges: 54285
+sol_cnt: 3066
+ok
+input_instance: instances/public/exact185.gr
+n: 347
+edges: 60031
+sol_cnt: 205
+ok
+input_instance: instances/public/exact187.gr
+n: 347
+edges: 60031
+sol_cnt: 3937
+ok
+input_instance: instances/public/exact189.gr
+n: 347
+edges: 60031
+sol_cnt: 8720
+ok
+input_instance: instances/public/exact191.gr
+n: 400
+edges: 79800
+sol_cnt: 20808
+ok
+input_instance: instances/public/exact193.gr
+n: 400
+edges: 79800
+sol_cnt: 21506
+ok
+input_instance: instances/public/exact195.gr
+n: 620
+edges: 191890
+sol_cnt: 2652
+ok
+input_instance: instances/public/exact197.gr
+n: 620
+edges: 191890
+sol_cnt: 17567
+ok
+input_instance: instances/public/exact199.gr
+n: 620
+edges: 191890
+sol_cnt: 28435
