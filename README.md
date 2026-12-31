@@ -4,8 +4,8 @@ cat > README.md << 'EOF'
 
 Repo ini berisi pekerjaan untuk tugas CAL61AB3 (Desain Algoritma Lanjut). Isinya:
 skrip untuk membangun dua solver peserta PACE 2021, menjalankan benchmark exact dan
-heuristic pada 100 instance publik, memvalidasi setiap solusi, dan hasil yang dipakai
-di laporan.
+heuristic pada 100 instance publik, memvalidasi setiap solusi, menguji usulan perbaikan
+(fallback pencarian lokal), dan hasil yang dipakai di laporan.
 
 ## Isi repo
 
@@ -17,16 +17,18 @@ di laporan.
 | `hasil/exact/` | CSV dan summary run exact (batas 60 detik). |
 | `hasil/heuristic/` | CSV dan summary run heuristic (batas 30 detik). |
 | `hasil/validasi/` | Hasil validasi ulang setiap file solusi. |
+| `hasil/alternatif_solusi/` | Skrip konversi dan pembanding hasil, beserta summary (lihat bagian "Alternatif solusi"). |
+| `perbaikan/` | Usulan perbaikan: fallback pencarian lokal, kode dan hasil (lihat bagian "Usulan perbaikan"). |
 | `log/` | Log run. |
 | `validasi-solusi.py` | Skrip validasi: menghitung ulang jumlah edit dan memeriksa cluster graph. |
 | `jalankan-semua.sh` | Skrip pembungkus untuk menjalankan exact dan heuristic. |
-| `paper.pdf` (di `goat/exact/`) | Deskripsi solver GOAT. |
+| `run-semua.sh` | Skrip pipeline lengkap (exact, heuristic, validasi). |
 
-Instance **tidak** ikut di repo karena ukurannya besar (sekitar 240 MB). Cara mengunduhnya ada di bagian "Langkah 4".
+Instance **tidak** ikut di repo karena ukurannya besar (sekitar 240 MB). Cara mengunduhnya ada di Langkah 3.
 
 ## Yang perlu dilakukan dari awal
 
-Semua perintah dijalankan di Ubuntu (WSL) di Windows. Tutorial lengkap dengan penjelasan per baris ada di file `Tutorial_PACE2021.docx`.
+Semua perintah dijalankan di Ubuntu (WSL) di Windows. Tutorial lengkap dengan penjelasan per baris ada di file tutorial terpisah.
 
 1. **Pasang alat**
    ```bash
@@ -118,7 +120,47 @@ python3 validasi-solusi.py --bench benchmark-pace-2021 \
 
 Status run dan arti INVALID:
 - **SOLVED / OK**: solusi lengkap dan sudah divalidasi ulang (VALID).
-- **TIMEOUT / NO_OUTPUT**: solver tidak selesai dalam batas waktu. File `.sol` yang ada berisi output parsial, sehingga validator menandainya INVALID. Ini bukan solusi dan dicatat sebagai tidak terselesaikan.
+- **TIMEOUT / NO_OUTPUT**: solver tidak selesai dalam batas waktu. File `.sol` yang tersimpan berukuran **0 byte**. Validator membandingkannya dengan graf asli, sehingga muncul pesan INVALID. Instance tersebut dicatat sebagai tidak terselesaikan, bukan sebagai solusi yang salah.
+
+## Usulan perbaikan: fallback pencarian lokal
+
+Folder `perbaikan/` berisi usulan untuk mengisi instance yang tidak punya solusi. Fallback memulai dari setiap simpul di kluster sendiri, lalu memindahkan simpul selama itu menurunkan jumlah edit k. Hasilnya diverifikasi ulang sebagai cluster graph. Fallback tidak mengubah solver asli.
+
+Isi folder:
+- `kode/perbaikan-lokal.py`: fallback itu sendiri.
+- `kode/uji_fallback_exact.py` dan `kode/uji_fallback_heuristic.py`: skrip untuk menjalankan ulang uji.
+- `hasil/fallback_exact.csv` dan `hasil/fallback_heuristic.csv`: hasil uji.
+
+Menjalankan satu file:
+
+```bash
+python3 perbaikan/kode/perbaikan-lokal.py \
+  --gr kapoce/instances/heur/heur091.gr \
+  --sol hasil/heuristic/solutions/goat/heur091.sol \
+  --out /tmp/heur091_baru.sol --time 30
+```
+
+Hasil yang tercatat:
+
+| Track | Instance | Valid | Keterangan |
+|---|---|---|---|
+| Exact | 100 | 100 | Dari 80 instance yang punya acuan optimum: 50 sama, 30 lebih buruk, 0 lebih baik. Rata-rata selisih relatif 0,692%, maksimum 11,905%. 20 instance tanpa acuan (keduanya timeout) tetap mendapat solusi valid. |
+| Heuristic | 16 | 16 | Instance yang GOAT tidak hasilkan solusi valid. Rata-rata skor 98,29 (rentang 92,48 sampai 100). |
+
+Keterbatasan:
+- Fallback dijalankan sekali dengan urutan acak tetap, tanpa restart.
+- Waktu di `fallback_heuristic.csv` juga mencakup pembacaan graf dan penulisan hasil. Empat instance terbesar (heur189, heur195, heur197, heur199) melewati 30 detik karena itu.
+- Skor heuristic dihitung terhadap KaPoCE, bukan terhadap nilai optimum.
+
+## Alternatif solusi
+
+Folder `hasil/alternatif_solusi/` berisi skrip konversi dan pembanding hasil, beserta summary:
+- `konverter_exact.py`, `konverter_heuristic.py`: mengubah format hasil.
+- `pembanding_exact.py`, `pembanding_heuristic.py`, `tambah_perbandingan.py`: membandingkan hasil antar solver atau antar versi.
+- `buat_summary_txt.py`: membuat ringkasan teks.
+- `summary_pembanding_exact.csv`, `summary_pembanding_heuristic.csv`, `summary_alternatif.txt`: hasil perbandingan.
+
+Untuk cara pemakaian setiap skrip, lihat bagian awal (docstring atau komentar) di file skrip masing-masing.
 
 ## Catatan penting
 
