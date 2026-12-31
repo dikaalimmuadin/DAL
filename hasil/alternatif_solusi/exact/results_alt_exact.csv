@@ -1,0 +1,101 @@
+track,instance,n,m,solver,status,edits,wall_s,note
+exact,exact001.gr,10,11,ls_fallback,LS_FALLBACK,3,0.0,acuan=3
+exact,exact003.gr,20,73,ls_fallback,LS_FALLBACK,43,0.01,acuan=42
+exact,exact005.gr,20,97,ls_fallback,LS_FALLBACK,46,0.0,acuan=46
+exact,exact007.gr,30,147,ls_fallback,LS_FALLBACK,86,0.01,acuan=86
+exact,exact009.gr,30,175,ls_fallback,LS_FALLBACK,90,0.02,acuan=90
+exact,exact011.gr,30,291,ls_fallback,LS_FALLBACK,81,0.01,acuan=81
+exact,exact013.gr,40,297,ls_fallback,LS_FALLBACK,181,0.02,acuan=181
+exact,exact015.gr,40,360,ls_fallback,LS_FALLBACK,164,0.02,acuan=164
+exact,exact017.gr,50,385,ls_fallback,LS_FALLBACK,236,0.04,acuan=236
+exact,exact019.gr,50,489,ls_fallback,LS_FALLBACK,298,0.03,tanpa acuan
+exact,exact021.gr,50,872,ls_fallback,LS_FALLBACK,322,0.02,acuan=322
+exact,exact023.gr,60,676,ls_fallback,LS_FALLBACK,281,0.03,acuan=281
+exact,exact025.gr,60,1053,ls_fallback,LS_FALLBACK,439,0.04,acuan=439
+exact,exact027.gr,70,795,ls_fallback,LS_FALLBACK,432,0.04,acuan=432
+exact,exact029.gr,70,1011,ls_fallback,LS_FALLBACK,509,0.05,acuan=509
+exact,exact031.gr,70,1596,ls_fallback,LS_FALLBACK,285,0.03,acuan=285
+exact,exact033.gr,80,1348,ls_fallback,LS_FALLBACK,672,0.07,acuan=672
+exact,exact035.gr,80,1831,ls_fallback,LS_FALLBACK,385,0.03,acuan=385
+exact,exact037.gr,90,1330,ls_fallback,LS_FALLBACK,703,0.06,acuan=703
+exact,exact039.gr,90,1456,ls_fallback,LS_FALLBACK,665,0.05,acuan=665
+exact,exact041.gr,90,2319,ls_fallback,LS_FALLBACK,184,0.03,acuan=184
+exact,exact043.gr,100,1624,ls_fallback,LS_FALLBACK,984,0.07,tanpa acuan
+exact,exact045.gr,100,1981,ls_fallback,LS_FALLBACK,1085,0.07,acuan=1085
+exact,exact047.gr,100,3274,ls_fallback,LS_FALLBACK,749,0.06,acuan=749
+exact,exact049.gr,113,1896,ls_fallback,LS_FALLBACK,854,0.08,acuan=854
+exact,exact051.gr,120,2251,ls_fallback,LS_FALLBACK,1622,0.13,tanpa acuan
+exact,exact053.gr,120,2588,ls_fallback,LS_FALLBACK,1481,0.13,tanpa acuan
+exact,exact055.gr,120,3723,ls_fallback,LS_FALLBACK,1410,0.15,acuan=1410
+exact,exact057.gr,121,486,ls_fallback,LS_FALLBACK,122,0.07,acuan=122
+exact,exact059.gr,121,2174,ls_fallback,LS_FALLBACK,976,0.09,acuan=976
+exact,exact061.gr,129,613,ls_fallback,LS_FALLBACK,116,0.08,acuan=116
+exact,exact063.gr,129,2476,ls_fallback,LS_FALLBACK,665,0.07,acuan=665
+exact,exact065.gr,129,8112,ls_fallback,LS_FALLBACK,128,0.04,acuan=128
+exact,exact067.gr,139,2877,ls_fallback,LS_FALLBACK,792,0.08,acuan=792
+exact,exact069.gr,140,2915,ls_fallback,LS_FALLBACK,2151,0.22,tanpa acuan
+exact,exact071.gr,140,4298,ls_fallback,LS_FALLBACK,2134,0.12,acuan=2131
+exact,exact073.gr,140,5137,ls_fallback,LS_FALLBACK,1612,0.08,acuan=1612
+exact,exact075.gr,144,1191,ls_fallback,LS_FALLBACK,132,0.08,acuan=132
+exact,exact077.gr,144,3089,ls_fallback,LS_FALLBACK,78,0.08,acuan=78
+exact,exact079.gr,159,433,ls_fallback,LS_FALLBACK,48,0.11,acuan=48
+exact,exact081.gr,159,3752,ls_fallback,LS_FALLBACK,2042,0.2,acuan=2042
+exact,exact083.gr,160,4259,ls_fallback,LS_FALLBACK,2941,0.22,tanpa acuan
+exact,exact085.gr,160,5705,ls_fallback,LS_FALLBACK,1047,0.09,acuan=1047
+exact,exact087.gr,160,9200,ls_fallback,LS_FALLBACK,3243,0.14,acuan=3243
+exact,exact089.gr,171,1623,ls_fallback,LS_FALLBACK,534,0.17,acuan=534
+exact,exact091.gr,180,4602,ls_fallback,LS_FALLBACK,3241,0.21,tanpa acuan
+exact,exact093.gr,180,6502,ls_fallback,LS_FALLBACK,3842,0.18,tanpa acuan
+exact,exact095.gr,180,7945,ls_fallback,LS_FALLBACK,358,0.09,acuan=358
+exact,exact097.gr,184,468,ls_fallback,LS_FALLBACK,96,0.16,acuan=95
+exact,exact099.gr,184,1367,ls_fallback,LS_FALLBACK,650,0.2,acuan=650
+exact,exact101.gr,200,6731,ls_fallback,LS_FALLBACK,4199,0.25,tanpa acuan
+exact,exact103.gr,200,7081,ls_fallback,LS_FALLBACK,4572,0.37,tanpa acuan
+exact,exact105.gr,200,12309,ls_fallback,LS_FALLBACK,5320,0.28,tanpa acuan
+exact,exact107.gr,204,632,ls_fallback,LS_FALLBACK,276,0.25,acuan=274
+exact,exact109.gr,204,6212,ls_fallback,LS_FALLBACK,2436,0.2,acuan=2436
+exact,exact111.gr,204,12271,ls_fallback,LS_FALLBACK,2412,0.19,acuan=2412
+exact,exact113.gr,204,19608,ls_fallback,LS_FALLBACK,999,0.08,acuan=999
+exact,exact115.gr,211,1705,ls_fallback,LS_FALLBACK,308,0.2,acuan=306
+exact,exact117.gr,211,6633,ls_fallback,LS_FALLBACK,2777,0.24,acuan=2777
+exact,exact119.gr,213,1826,ls_fallback,LS_FALLBACK,184,0.13,acuan=184
+exact,exact121.gr,213,6773,ls_fallback,LS_FALLBACK,742,0.15,acuan=742
+exact,exact123.gr,215,2070,ls_fallback,LS_FALLBACK,416,0.19,acuan=416
+exact,exact125.gr,215,6896,ls_fallback,LS_FALLBACK,1413,0.24,acuan=1413
+exact,exact127.gr,216,3070,ls_fallback,LS_FALLBACK,130,0.23,acuan=130
+exact,exact129.gr,216,6964,ls_fallback,LS_FALLBACK,2211,0.19,acuan=2211
+exact,exact131.gr,221,1091,ls_fallback,LS_FALLBACK,386,0.25,acuan=386
+exact,exact133.gr,221,18291,ls_fallback,LS_FALLBACK,4836,0.15,acuan=4836
+exact,exact135.gr,232,3633,ls_fallback,LS_FALLBACK,778,0.24,acuan=772
+exact,exact137.gr,232,5578,ls_fallback,LS_FALLBACK,16,0.11,acuan=16
+exact,exact139.gr,232,17300,ls_fallback,LS_FALLBACK,5514,0.17,acuan=5514
+exact,exact141.gr,250,1450,ls_fallback,LS_FALLBACK,701,0.43,acuan=697
+exact,exact143.gr,250,3813,ls_fallback,LS_FALLBACK,1475,0.31,acuan=1475
+exact,exact145.gr,250,6574,ls_fallback,LS_FALLBACK,1761,0.29,acuan=1761
+exact,exact147.gr,250,11421,ls_fallback,LS_FALLBACK,3975,0.27,acuan=3975
+exact,exact149.gr,250,22395,ls_fallback,LS_FALLBACK,5807,0.2,acuan=5807
+exact,exact151.gr,250,29867,ls_fallback,LS_FALLBACK,1258,0.07,acuan=1258
+exact,exact153.gr,250,31119,ls_fallback,LS_FALLBACK,6,0.07,acuan=6
+exact,exact155.gr,263,1295,ls_fallback,LS_FALLBACK,63,0.22,acuan=63
+exact,exact157.gr,263,3422,ls_fallback,LS_FALLBACK,1117,0.34,acuan=1117
+exact,exact159.gr,263,20837,ls_fallback,LS_FALLBACK,1483,0.23,acuan=1483
+exact,exact161.gr,279,2000,ls_fallback,LS_FALLBACK,333,0.37,acuan=333
+exact,exact163.gr,279,5825,ls_fallback,LS_FALLBACK,1538,0.31,acuan=1538
+exact,exact165.gr,279,24777,ls_fallback,LS_FALLBACK,6094,0.25,acuan=6094
+exact,exact167.gr,300,14191,ls_fallback,LS_FALLBACK,9864,0.87,tanpa acuan
+exact,exact169.gr,300,15456,ls_fallback,LS_FALLBACK,9562,0.63,tanpa acuan
+exact,exact171.gr,300,25919,ls_fallback,LS_FALLBACK,2901,0.24,acuan=2901
+exact,exact173.gr,313,1764,ls_fallback,LS_FALLBACK,100,0.47,acuan=100
+exact,exact175.gr,313,3516,ls_fallback,LS_FALLBACK,557,0.39,acuan=557
+exact,exact177.gr,313,14634,ls_fallback,LS_FALLBACK,4089,0.39,acuan=4089
+exact,exact179.gr,330,1370,ls_fallback,LS_FALLBACK,650,0.78,tanpa acuan
+exact,exact181.gr,330,3253,ls_fallback,LS_FALLBACK,1585,0.87,tanpa acuan
+exact,exact183.gr,330,5613,ls_fallback,LS_FALLBACK,2821,0.61,tanpa acuan
+exact,exact185.gr,347,1456,ls_fallback,LS_FALLBACK,205,0.65,acuan=203
+exact,exact187.gr,347,7500,ls_fallback,LS_FALLBACK,3814,0.58,acuan=3814
+exact,exact189.gr,347,31752,ls_fallback,LS_FALLBACK,8563,0.44,acuan=8563
+exact,exact191.gr,400,31201,ls_fallback,LS_FALLBACK,18427,1.19,tanpa acuan
+exact,exact193.gr,400,42153,ls_fallback,LS_FALLBACK,20429,0.86,tanpa acuan
+exact,exact195.gr,620,3992,ls_fallback,LS_FALLBACK,2553,7.47,tanpa acuan
+exact,exact197.gr,620,35188,ls_fallback,LS_FALLBACK,15849,2.28,tanpa acuan
+exact,exact199.gr,620,163863,ls_fallback,LS_FALLBACK,27073,0.61,acuan=27073

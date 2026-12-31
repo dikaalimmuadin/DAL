@@ -1,0 +1,189 @@
+======================================================================
+RINGKASAN HASIL ALTERNATIF SOLUSI (FALLBACK LOCAL SEARCH)
+Dibuat: 2026-12-30 06:16
+======================================================================
+
+1. TRACK EXACT (batas 60 detik per instance)
+----------------------------------------------------------------------
+Total instance                : 100
+KaPoCE   selesai / timeout    : 80 / 20
+GOAT     selesai / timeout    : 46 / 54
+Alternatif menghasilkan solusi valid : 100 dari 100
+
+Instance dengan acuan optimum : 80
+Instance tanpa acuan          : 20  (tidak ada solver yang selesai)
+Selisih rata-rata (edit)      : 0.263
+Selisih median                : 0.0
+Selisih maksimum              : 6
+Jumlah optimal (selisih 0)    : 72 dari 80
+
+Tabel per instance (hanya yang punya acuan):
+instance          KaPoCE      GOAT       alt      best   selisih
+exact001.gr            3         3         3         3         0
+exact003.gr           42        42        43        42         1
+exact005.gr           46        46        46        46         0
+exact007.gr           86        86        86        86         0
+exact009.gr           90        90        90        90         0
+exact011.gr           81        81        81        81         0
+exact013.gr          181         -       181       181         0
+exact015.gr          164       164       164       164         0
+exact017.gr          236         -       236       236         0
+exact021.gr          322       322       322       322         0
+exact023.gr          281       281       281       281         0
+exact025.gr          439       439       439       439         0
+exact027.gr          432         -       432       432         0
+exact029.gr          509       509       509       509         0
+exact031.gr          285       285       285       285         0
+exact033.gr          672         -       672       672         0
+exact035.gr          385       385       385       385         0
+exact037.gr          703         -       703       703         0
+exact039.gr          665       665       665       665         0
+exact041.gr          184       184       184       184         0
+exact045.gr         1085         -      1085      1085         0
+exact047.gr          749       749       749       749         0
+exact049.gr          854         -       854       854         0
+exact055.gr         1410         -      1410      1410         0
+exact057.gr          122       122       122       122         0
+exact059.gr          976         -       976       976         0
+exact061.gr          116       116       116       116         0
+exact063.gr          665         -       665       665         0
+exact065.gr          128       128       128       128         0
+exact067.gr          792       792       792       792         0
+exact071.gr         2131         -      2134      2131         3
+exact073.gr         1612      1612      1612      1612         0
+exact075.gr          132       132       132       132         0
+exact077.gr           78        78        78        78         0
+exact079.gr           48        48        48        48         0
+exact081.gr         2042         -      2042      2042         0
+exact085.gr         1047      1047      1047      1047         0
+exact087.gr         3243         -      3243      3243         0
+exact089.gr          534         -       534       534         0
+exact095.gr          358       358       358       358         0
+exact097.gr           95        95        96        95         1
+exact099.gr          650         -       650       650         0
+exact107.gr          274         -       276       274         2
+exact109.gr         2436         -      2436      2436         0
+exact111.gr         2412      2412      2412      2412         0
+exact113.gr          999       999       999       999         0
+exact115.gr          306       306       308       306         2
+exact117.gr         2777         -      2777      2777         0
+exact119.gr          184       184       184       184         0
+exact121.gr          742       742       742       742         0
+exact123.gr          416       416       416       416         0
+exact125.gr         1413      1413      1413      1413         0
+exact127.gr          130       130       130       130         0
+exact129.gr         2211         -      2211      2211         0
+exact131.gr          386         -       386       386         0
+exact133.gr         4836         -      4836      4836         0
+exact135.gr          772       772       778       772         6
+exact137.gr           16        16        16        16         0
+exact139.gr         5514         -      5514      5514         0
+exact141.gr          697         -       701       697         4
+exact143.gr         1475         -      1475      1475         0
+exact145.gr         1761         -      1761      1761         0
+exact147.gr         3975         -      3975      3975         0
+exact149.gr         5807         -      5807      5807         0
+exact151.gr         1258      1258      1258      1258         0
+exact153.gr            6         6         6         6         0
+exact155.gr           63        63        63        63         0
+exact157.gr         1117         -      1117      1117         0
+exact159.gr         1483      1483      1483      1483         0
+exact161.gr          333       333       333       333         0
+exact163.gr         1538         -      1538      1538         0
+exact165.gr         6094         -      6094      6094         0
+exact171.gr         2901      2901      2901      2901         0
+exact173.gr          100       100       100       100         0
+exact175.gr          557       557       557       557         0
+exact177.gr         4089         -      4089      4089         0
+exact185.gr          203       203       205       203         2
+exact187.gr         3814         -      3814      3814         0
+exact189.gr         8563         -      8563      8563         0
+exact199.gr        27073         -     27073     27073         0
+
+Instance tanpa acuan (alternatif memberi solusi valid, kualitas tidak diketahui):
+  - exact019.gr
+  - exact043.gr
+  - exact051.gr
+  - exact053.gr
+  - exact069.gr
+  - exact083.gr
+  - exact091.gr
+  - exact093.gr
+  - exact101.gr
+  - exact103.gr
+  - exact105.gr
+  - exact167.gr
+  - exact169.gr
+  - exact179.gr
+  - exact181.gr
+  - exact183.gr
+  - exact191.gr
+  - exact193.gr
+  - exact195.gr
+  - exact197.gr
+
+
+2. TRACK HEURISTIC (batas 30 detik per instance)
+----------------------------------------------------------------------
+Jumlah instance yang diuji alternatif : 6
+CATATAN: hanya 6 instance GOAT kecil (n <= 1190). Bukan 100 instance.
+
+KaPoCE      : valid 6 dari 6, skor rata-rata 100.0000
+GOAT        : tidak ada hasil valid pada instance ini
+Alternatif  : valid 6 dari 6, skor rata-rata 99.9419
+
+instance            KaPoCE        GOAT         alt     s_min
+heur091.gr           100.0           -     99.8681     22706
+heur093.gr           100.0           -     99.8921     35181
+heur095.gr           100.0           -     99.9492      3938
+heur097.gr           100.0           -       100.0      4034
+heur099.gr           100.0           -     99.9418     15468
+heur101.gr           100.0           -       100.0     23295
+
+Skor = 100 * s_min / s. Skor 100 berarti sama dengan solusi terkecil yang diketahui.
+
+3. CATATAN
+----------------------------------------------------------------------
+- Fallback adalah mekanisme keamanan: memberi solusi valid saat solver gagal.
+- Pada instance yang diselesaikan solver asli, fallback tidak lebih baik.
+- Angka waktu dan skor berasal dari batas waktu yang lebih pendek dari PACE resmi.
+4. PERBANDINGAN SEBELUM VS SESUDAH
+----------------------------------------------------------------------
+
+4a. Track exact (100 instance)
+Metrik                                           Sebelum     Sesudah
+Instance dengan solusi valid                          80         100
+Instance tanpa solusi (nilai nol)                     20           0
+Instance dengan acuan optimum                         80          80
+
+Selisih edit (alternatif - terbaik) pada instance dengan acuan:
+  selisih 0 (sama dengan terbaik) : 72
+  selisih positif (lebih buruk)   : 8
+  selisih negatif (lebih baik)    : 0
+  rata-rata selisih mutlak        : 0.263 edit
+  rata-rata selisih relatif       : 0.091 %
+  median selisih relatif          : 0.000 %
+  selisih maksimum                : 6 edit
+
+Uji tanda (sign test), satu sisi, H1: alternatif lebih buruk
+  n efektif (selisih tidak nol)   : 8
+  p-value                         : 0.0039
+  Kesimpulan                      : signifikan (alternatif lebih buruk)
+
+4b. Track heuristic (6 instance GOAT kecil)
+Metrik                                            KaPoCE  Alternatif
+Instance valid                                         6           6
+Rata-rata skor                                  100.0000     99.9419
+
+Instance alternatif lebih buruk : 0
+Instance sama                  : 2
+Instance alternatif lebih baik : 4
+p-value uji tanda (satu sisi)  : 0.0625
+Catatan: sampel 6 instance terlalu kecil untuk kesimpulan kuat.
+
+Kesimpulan:
+- Alternatif memberi solusi valid pada 100 dari 100 instance exact,
+  dibanding 80 dari 100 untuk solver terbaik (peningkatan cakupan).
+- Pada instance yang punya acuan, alternatif tidak pernah lebih baik
+  dari solver terbaik. Secara statistik alternatif lebih buruk.
+- Alternatif adalah mekanisme keamanan, bukan solusi yang lebih baik.

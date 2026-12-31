@@ -1,0 +1,7 @@
+track,instance,n,m,solver,status,edits,wall_s,note
+heuristic,heur091.gr,926,35535,ls_fallback,LS_FALLBACK,22736,4.1,seed=0
+heuristic,heur093.gr,926,53620,ls_fallback,LS_FALLBACK,35219,2.0,seed=0
+heuristic,heur095.gr,1051,17922,ls_fallback,LS_FALLBACK,3940,2.3,seed=0
+heuristic,heur097.gr,1051,39275,ls_fallback,LS_FALLBACK,4034,1.2,seed=0
+heuristic,heur099.gr,1190,41737,ls_fallback,LS_FALLBACK,15477,3.2,seed=0
+heuristic,heur101.gr,1190,91104,ls_fallback,LS_FALLBACK,23295,1.2,seed=0
